@@ -59,8 +59,9 @@ export default function GamesPage() {
                 <div className="py-5 text-soft">
                   <p className="font-display text-2xl font-semibold">{game.title}</p>
                   <p className="mt-1">
-                    Этот браузер не умеет озвучивать текст. Откройте приложение в Chrome, Edge или
-                    Safari.
+                    {game.id === 'speak'
+                      ? 'Этот браузер не умеет распознавать речь. Откройте приложение в Chrome, Edge или Safari.'
+                      : 'Этот браузер не умеет озвучивать текст. Откройте приложение в Chrome, Edge или Safari.'}
                   </p>
                 </div>
               )}

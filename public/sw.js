@@ -1,6 +1,6 @@
 // Офлайн-режим: страница берётся из сети, а без неё — из кеша.
 // Файлы в /assets/ содержат хеш в имени и не меняются, поэтому сначала кеш.
-const CACHE = 'english-lang-v2'
+const CACHE = 'english-lang-v3'
 
 const precache = async () => {
   const cache = await caches.open(CACHE)

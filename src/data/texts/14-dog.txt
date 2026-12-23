@@ -1,0 +1,16 @@
+# Старик и собака
+> The old man and the dog
+An old man lived alone in a small village. | Старик жил один в маленькой деревне.
+One cold evening he heard a sound outside. | Одним холодным вечером он услышал звук снаружи.
+He opened the door and saw a wet, hungry dog. | Он открыл дверь и увидел мокрую голодную собаку.
+He gave the dog some bread and warm milk. | Он дал собаке хлеба и тёплого молока.
+The dog ate everything and slept near the fire. | Собака всё съела и уснула у огня.
+In the morning the old man opened the door again. | Утром старик снова открыл дверь.
+"You can go home now," he said. | «Теперь можешь идти домой», — сказал он.
+The dog looked at him and didn't move. | Собака посмотрела на него и не двинулась с места.
+"So this is your home," said the old man and smiled. | «Значит, твой дом здесь», — сказал старик и улыбнулся.
+---
+? Where did the old man live? | In a village. / In a city. / On an island. | В начале: *in a small village*.
+? What was the dog like? | Wet and hungry. / Big and angry. / Clean and happy. | В тексте: *a wet, hungry dog*.
+? Where did the dog sleep? | Near the fire. / In the garden. / On the bed. | В тексте: *slept near the fire*.
+? What happened in the morning? | The dog stayed. / The dog went home. / The man left. | Собака не ушла: *didn't move*.

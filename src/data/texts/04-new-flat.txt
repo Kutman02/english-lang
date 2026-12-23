@@ -1,0 +1,16 @@
+# Новая квартира
+> My new flat
+I have a new flat and I am very happy. | У меня новая квартира, и я очень рад.
+It is on the third floor of an old building. | Она на третьем этаже старого здания.
+There are two rooms, a kitchen and a small bathroom. | В ней две комнаты, кухня и маленькая ванная.
+There isn't a lift, so I walk up the stairs. | Лифта нет, поэтому я поднимаюсь по лестнице.
+My favourite room is the kitchen. | Моя любимая комната — кухня.
+It has a big window and you can see the park. | Там большое окно, и видно парк.
+I don't have much furniture yet. | У меня пока мало мебели.
+There is a bed, a table and two chairs. | Есть кровать, стол и два стула.
+Next week I am going to buy a sofa. | На следующей неделе я собираюсь купить диван.
+---
+? Where is the flat? | On the third floor. / On the first floor. / Near the sea. | В тексте: *on the third floor*.
+? What is not in the building? | A lift. / Stairs. / A kitchen. | В тексте: *There isn't a lift*.
+? What can you see from the kitchen? | The park. / The station. / A river. | В тексте: *you can see the park*.
+? What is he going to buy? | A sofa. / A bed. / A table. | В тексте: *I am going to buy a sofa*.

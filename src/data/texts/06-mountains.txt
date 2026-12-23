@@ -1,0 +1,16 @@
+# Выходные в горах
+> A weekend in the mountains
+Last weekend I went to the mountains with my friends. | В прошлые выходные я ездил с друзьями в горы.
+We left early in the morning. | Мы выехали рано утром.
+The weather was sunny but cold. | Погода была солнечная, но холодная.
+We walked for four hours and saw a beautiful lake. | Мы шли четыре часа и увидели красивое озеро.
+The water was so cold that nobody swam. | Вода была такой холодной, что никто не купался.
+We made a fire and cooked fish for lunch. | Мы развели костёр и приготовили на обед рыбу.
+In the evening it started to rain. | Вечером начался дождь.
+We ran to the car and laughed all the way. | Мы бежали к машине и смеялись всю дорогу.
+I was tired, but it was a great day. | Я устал, но это был отличный день.
+---
+? What was the weather like in the morning? | Sunny but cold. / Warm and windy. / Rainy. | В тексте: *sunny but cold*.
+? Why did nobody swim? | The water was cold. / It was late. / They were hungry. | В тексте: *The water was so cold that nobody swam*.
+? What did they have for lunch? | Fish. / Meat. / Soup. | В тексте: *cooked fish for lunch*.
+? What happened in the evening? | It started to rain. / It started to snow. / They lost the car. | В тексте: *it started to rain*.

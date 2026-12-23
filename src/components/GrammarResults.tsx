@@ -15,7 +15,7 @@ export default function GrammarResults({
   children: ReactNode
 }) {
   return (
-    <section>
+    <section className="pt-8 sm:pt-14">
       <h1 className="text-3xl sm:text-4xl">{title}</h1>
       <p className="mt-3 text-lg text-soft">{note}</p>
       <div className="mt-6 flex flex-wrap gap-3">{children}</div>

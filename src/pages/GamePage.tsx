@@ -2,10 +2,12 @@ import { useState } from 'react'
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom'
 import Exercise from '../components/Exercise'
 import MatchGame from '../components/MatchGame'
+import NextStep from '../components/NextStep'
 import Results from '../components/Results'
+import SessionBar from '../components/SessionBar'
 import SprintGame from '../components/SprintGame'
 import { fitsGame, games, isAvailable, resolveSet, type Game } from '../lib/games'
-import { answerInGame, getProgress, saveRecord } from '../lib/progress'
+import { answerInGame, finishGame, getProgress, saveRecord } from '../lib/progress'
 import { shuffle, type Word } from '../lib/words'
 
 export interface Outcome {
@@ -30,6 +32,7 @@ export default function GamePage() {
   const listLink = `/games?set=${set.id}`
 
   const finish = (result: Outcome) => {
+    finishGame()
     const isBest =
       game.record !== undefined &&
       result.value !== undefined &&
@@ -40,10 +43,10 @@ export default function GamePage() {
   if (outcome) {
     return (
       <Results title={outcome.title} note={outcome.note} missed={outcome.missed}>
+        <NextStep />
         <button
           type="button"
-          autoFocus
-          className="btn btn-primary"
+          className="btn"
           onClick={() => {
             setOutcome(null)
             setRound(round + 1)
@@ -58,32 +61,31 @@ export default function GamePage() {
     )
   }
 
+  if (game.kinds) {
+    return <Quiz key={round} game={game} words={set.words} exitTo={listLink} onFinish={finish} />
+  }
+
   return (
-    <div className="mx-auto max-w-2xl">
-      <div className="mb-6 flex items-center justify-between gap-4">
-        <p className="font-display text-xl font-semibold">{game.title}</p>
-        <Link to={listLink} className="inline-flex min-h-11 shrink-0 items-center text-pen">
-          Выйти из игры
-        </Link>
-      </div>
+    <>
+      <SessionBar exitTo={listLink}>{game.title}</SessionBar>
       {game.id === 'match' ? (
         <MatchGame key={round} words={set.words} onFinish={finish} />
-      ) : game.id === 'sprint' ? (
-        <SprintGame key={round} words={set.words} onFinish={finish} />
       ) : (
-        <Quiz key={round} game={game} words={set.words} onFinish={finish} />
+        <SprintGame key={round} words={set.words} onFinish={finish} />
       )}
-    </div>
+    </>
   )
 }
 
 function Quiz({
   game,
   words,
+  exitTo,
   onFinish,
 }: {
   game: Game
   words: Word[]
+  exitTo: string
   onFinish: (outcome: Outcome) => void
 }) {
   const [items] = useState(() =>
@@ -114,9 +116,9 @@ function Quiz({
 
   return (
     <>
-      <p className="mb-4 text-soft">
-        Задание {index + 1} из {items.length}
-      </p>
+      <SessionBar exitTo={exitTo} share={index / items.length}>
+        {index + 1} из {items.length}
+      </SessionBar>
       <Exercise key={index} word={item.word} kind={item.kind} onNext={handleNext} />
     </>
   )

@@ -1,19 +1,11 @@
 import { canSpeak } from './speech'
 import { dayNumber, dueWords, newWords, todayLog, type Progress } from './progress'
+import type { ExerciseKind, StepKind } from './steps'
 import { allWords, shuffle, type Topic, type Word } from './words'
-
-export type ExerciseKind = 'en-ru' | 'ru-en' | 'listen' | 'gap' | 'type' | 'build'
-export type StepKind = 'intro' | ExerciseKind
 
 export interface Step {
   word: Word
   kind: StepKind
-}
-
-export interface Session {
-  queue: Step[]
-  /** Запасные слова: заменяют те, что отмечены «Уже знаю». */
-  spare: Word[]
 }
 
 const REVIEW_LIMIT = 20
@@ -49,16 +41,14 @@ export const planToday = (progress: Progress) => {
   }
 }
 
-export const buildSession = (progress: Progress, topic?: Topic, reviewOnly = false): Session => {
+export const buildSession = (progress: Progress, topic?: Topic): Step[] => {
   const words = topic?.words ?? allWords
   const review: Step[] = shuffle(dueWords(progress, words).slice(0, REVIEW_LIMIT)).map((word) => ({
     word,
     kind: reviewKind(progress.words[word.id].step),
   }))
 
-  const candidates = reviewOnly ? [] : newWords(progress, words)
-  const size = portionSize(progress)
-  const fresh = candidates.slice(0, size)
+  const fresh = newWords(progress, words).slice(0, portionSize(progress))
   const learning: Step[] = []
 
   for (let start = 0; start < fresh.length; start += GROUP_SIZE) {
@@ -69,5 +59,5 @@ export const buildSession = (progress: Progress, topic?: Topic, reviewOnly = fal
     }
   }
 
-  return { queue: [...review, ...learning], spare: candidates.slice(size) }
+  return [...review, ...learning]
 }

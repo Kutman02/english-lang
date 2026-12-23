@@ -1,0 +1,19 @@
+# Диалог: знакомство
+> Nice to meet you
+Tom: Hi! Is this seat free? | Привет! Это место свободно?
+Aida: Yes, please sit down. | Да, садитесь, пожалуйста.
+Tom: Thank you. I'm Tom. What's your name? | Спасибо. Я Том. А как вас зовут?
+Aida: I'm Aida. Nice to meet you. | Я Аида. Приятно познакомиться.
+Tom: Nice to meet you too. Where are you from? | Мне тоже приятно. Откуда вы?
+Aida: I'm from Kyrgyzstan. And you? | Я из Кыргызстана. А вы?
+Tom: I'm from Canada, but I work here. | Я из Канады, но работаю здесь.
+Aida: What do you do? | Кем вы работаете?
+Tom: I'm an engineer. Are you a student? | Я инженер. А вы студентка?
+Aida: Yes, I study history. Your job sounds interesting! | Да, я изучаю историю. Ваша работа звучит интересно!
+Tom: It is. Would you like some coffee? | Так и есть. Хотите кофе?
+Aida: Yes, please. | Да, пожалуйста.
+---
+? Where is Tom from? | Canada. / Kyrgyzstan. / England. | Он говорит: *I'm from Canada*.
+? What does Aida study? | History. / English. / Science. | Она говорит: *I study history*.
+? What is Tom's job? | He is an engineer. / He is a student. / He is a waiter. | Он говорит: *I'm an engineer*.
+? What does Tom offer at the end? | Coffee. / A job. / A ticket. | *Would you like some coffee?* — это вежливое предложение.

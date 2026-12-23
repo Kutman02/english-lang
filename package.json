@@ -8,7 +8,7 @@
     "build": "npm run check && tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "check": "node scripts/check-words.mjs && node scripts/check-grammar.mjs"
+    "check": "node scripts/check-words.mjs && node scripts/check-grammar.mjs && node scripts/check-texts.mjs"
   },
   "dependencies": {
     "@fontsource-variable/geologica": "^5.3.1",

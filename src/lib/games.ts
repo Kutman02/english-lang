@@ -1,5 +1,6 @@
+import { canRecognize } from './recognition'
 import { canSpeak } from './speech'
-import type { ExerciseKind } from './session'
+import type { ExerciseKind } from './steps'
 import type { Progress } from './progress'
 import { allWords, getTopic, sentenceTokens, type Word } from './words'
 
@@ -61,9 +62,20 @@ export const games: Game[] = [
     kinds: ['type'],
     rounds: 10,
   },
+  {
+    id: 'speak',
+    title: 'Скажи вслух',
+    about: 'Прочитайте предложение в микрофон. Увидите, какие слова вас поняли.',
+    kinds: ['speak'],
+    rounds: 6,
+  },
 ]
 
-export const isAvailable = (game: Game) => game.id !== 'listen' || canSpeak
+export const isAvailable = (game: Game) => {
+  if (game.id === 'listen') return canSpeak
+  if (game.id === 'speak') return canRecognize
+  return true
+}
 
 export const MINE = 'mine'
 /** Меньше слов — в играх пришлось бы повторять одни и те же. */
@@ -82,7 +94,7 @@ export const resolveSet = (progress: Progress, requested: string | null) => {
 }
 
 export const fitsGame = (game: Game, word: Word) => {
-  if (!game.kinds?.includes('build')) return true
+  if (!game.kinds?.some((kind) => kind === 'build' || kind === 'speak')) return true
   const length = sentenceTokens(word.example).length
   return length >= 4 && length <= 9
 }

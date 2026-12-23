@@ -1,0 +1,17 @@
+# Диалог: договариваемся о встрече
+> What are you doing on Saturday?
+Kate: Hi, Ben! What are you doing on Saturday? | Привет, Бен! Что ты делаешь в субботу?
+Ben: Hi, Kate! Nothing special. Why? | Привет, Кейт! Ничего особенного. А что?
+Kate: There is a new film at the cinema. Do you want to go? | В кино новый фильм. Хочешь пойти?
+Ben: Yes, I'd love to! What time does it start? | Да, с удовольствием! Во сколько он начинается?
+Kate: At seven. Let's meet at half past six. | В семь. Давай встретимся в половине седьмого.
+Ben: I can't at half past six. I play tennis until six. | В половине седьмого не могу. Я играю в теннис до шести.
+Kate: OK, how about ten to seven? | Хорошо, а без десяти семь?
+Ben: Perfect. Where shall we meet? | Отлично. Где встретимся?
+Kate: In front of the cinema. I'll buy the tickets. | Перед кинотеатром. Я куплю билеты.
+Ben: Great, and I'll buy the ice cream! | Здорово, а я куплю мороженое!
+---
+? Where are they going? | To the cinema. / To a café. / To play tennis. | Кейт зовёт на фильм: *a new film at the cinema*.
+? What time does the film start? | At seven. / At six. / At half past six. | На вопрос о начале она отвечает: *At seven*.
+? What does Ben do before the film? | He plays tennis. / He works. / He sleeps. | Он говорит: *I play tennis until six*.
+? Who will buy the tickets? | Kate. / Ben. / Nobody. | Кейт говорит: *I'll buy the tickets*.

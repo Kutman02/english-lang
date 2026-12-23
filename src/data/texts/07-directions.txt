@@ -1,0 +1,17 @@
+# Диалог: как пройти к вокзалу
+> Where is the station?
+Woman: Excuse me, how can I get to the station? | Извините, как мне пройти к вокзалу?
+Man: Go straight and turn left at the bank. | Идите прямо и поверните налево у банка.
+Woman: Left at the bank. And then? | Налево у банка. А потом?
+Man: Then walk past the park. The station is on the right. | Потом пройдите мимо парка. Вокзал будет справа.
+Woman: Is it far from here? | Это далеко отсюда?
+Man: No, it is about ten minutes on foot. | Нет, минут десять пешком.
+Woman: My train leaves in fifteen minutes! | Мой поезд отправляется через пятнадцать минут!
+Man: Then take the number five bus. It stops over there. | Тогда садитесь на пятый автобус. Он останавливается вон там.
+Woman: Thank you very much! | Большое спасибо!
+Man: You're welcome. Have a good trip! | Пожалуйста. Хорошей поездки!
+---
+? Where does she need to go? | To the station. / To the bank. / To the park. | Она спрашивает: *how can I get to the station?*
+? Where should she turn left? | At the bank. / At the park. / At the bus stop. | Он говорит: *turn left at the bank*.
+? How far is it on foot? | About ten minutes. / About five minutes. / About an hour. | В диалоге: *about ten minutes on foot*.
+? Why should she take the bus? | Her train leaves soon. / It is raining. / Her bag is heavy. | Поезд уходит через пятнадцать минут.

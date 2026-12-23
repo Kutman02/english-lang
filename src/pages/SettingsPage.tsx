@@ -11,7 +11,7 @@ import {
   useProgress,
   type Settings,
 } from '../lib/progress'
-import { canSpeak, speak } from '../lib/speech'
+import { canSpeak, speak, useVoices, voicesFor } from '../lib/speech'
 
 const downloadProgress = () => {
   const blob = new Blob([JSON.stringify(getProgress())], { type: 'application/json' })
@@ -26,6 +26,7 @@ export default function SettingsPage() {
   const progress = useProgress()
   const { settings } = progress
   const canInstall = useCanInstall()
+  const voices = voicesFor(useVoices(), settings.accent)
   const [message, setMessage] = useState('')
   const [confirmReset, setConfirmReset] = useState(false)
 
@@ -68,6 +69,19 @@ export default function SettingsPage() {
           </select>
         </label>
 
+        <label>
+          <span className="mb-2 block font-medium">Оформление</span>
+          <select
+            className="field"
+            value={settings.theme}
+            onChange={(event) => updateSettings({ theme: event.target.value as Settings['theme'] })}
+          >
+            <option value="system">Как в системе</option>
+            <option value="light">Светлое</option>
+            <option value="dark">Тёмное</option>
+          </select>
+        </label>
+
         {canSpeak && (
           <>
             <label>
@@ -76,13 +90,30 @@ export default function SettingsPage() {
                 className="field"
                 value={settings.accent}
                 onChange={(event) =>
-                  updateSettings({ accent: event.target.value as Settings['accent'] })
+                  updateSettings({ accent: event.target.value as Settings['accent'], voice: '' })
                 }
               >
                 <option value="en-GB">Британское (как в транскрипции)</option>
                 <option value="en-US">Американское</option>
               </select>
             </label>
+            {voices.length > 1 && (
+              <label>
+                <span className="mb-2 block font-medium">Голос</span>
+                <select
+                  className="field"
+                  value={voices.some((voice) => voice.name === settings.voice) ? settings.voice : ''}
+                  onChange={(event) => updateSettings({ voice: event.target.value })}
+                >
+                  <option value="">Лучший из доступных</option>
+                  {voices.map((voice) => (
+                    <option key={voice.voiceURI} value={voice.name}>
+                      {voice.name}
+                    </option>
+                  ))}
+                </select>
+              </label>
+            )}
             <Checkbox
               label="Говорить медленнее"
               checked={settings.slow}
@@ -108,6 +139,10 @@ export default function SettingsPage() {
       <p className="mt-2 text-soft">
         Он хранится только в этом браузере. Если очистить данные сайта, прогресс пропадёт, поэтому
         иногда скачивайте копию. Через неё же можно перейти на другое устройство.
+      </p>
+      <p className="mt-2 text-soft">
+        На iPhone добавьте приложение на экран «Домой»: Safari стирает данные сайтов, которые не
+        открывали неделю.
       </p>
       <div className="mt-4 flex flex-wrap gap-3">
         <button type="button" className="btn" onClick={downloadProgress}>

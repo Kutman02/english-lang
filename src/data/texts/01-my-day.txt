@@ -1,0 +1,16 @@
+# Мой день
+> My day
+My name is Anna and I am a nurse. | Меня зовут Анна, я медсестра.
+I get up at six every day. | Я встаю в шесть каждый день.
+I have a shower and make breakfast. | Я принимаю душ и готовлю завтрак.
+I usually eat eggs and drink black coffee. | Обычно я ем яйца и пью чёрный кофе.
+At seven I go to work by bus. | В семь я еду на работу на автобусе.
+I work in a big hospital in the city centre. | Я работаю в большой больнице в центре города.
+I finish work at four and go to the shop. | Я заканчиваю работу в четыре и иду в магазин.
+In the evening I cook dinner and read a book. | Вечером я готовлю ужин и читаю книгу.
+I go to bed at ten because I get up early. | Я ложусь спать в десять, потому что рано встаю.
+---
+? What is Anna's job? | She is a nurse. / She is a teacher. / She is a cook. | В начале: *I am a nurse*.
+? How does she go to work? | By bus. / By car. / On foot. | В тексте: *I go to work by bus*.
+? When does she finish work? | At four. / At six. / At ten. | В тексте: *I finish work at four*.
+? Why does she go to bed at ten? | She gets up early. / She is ill. / She works at night. | Она объясняет: *because I get up early*.

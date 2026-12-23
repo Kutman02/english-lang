@@ -11,7 +11,7 @@ interface ResultsProps {
 
 export default function Results({ title, note, missed, children }: ResultsProps) {
   return (
-    <section className="mx-auto max-w-2xl">
+    <section className="pt-8 sm:pt-14">
       <h1 className="text-3xl sm:text-4xl">{title}</h1>
       {note && <p className="mt-3 text-lg text-soft">{note}</p>}
       <div className="mt-6 flex flex-wrap gap-3">{children}</div>

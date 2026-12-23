@@ -1,0 +1,18 @@
+# Диалог: у врача
+> At the doctor's
+Doctor: Good morning. What's the problem? | Доброе утро. Что вас беспокоит?
+Dan: I have a headache and a bad cough. | У меня болит голова и сильный кашель.
+Doctor: When did it start? | Когда это началось?
+Dan: Three days ago. | Три дня назад.
+Doctor: Do you have a temperature? | Температура есть?
+Dan: Yes, it was high last night. | Да, вчера вечером была высокая.
+Doctor: Open your mouth, please. I see. You have a cold. | Откройте рот, пожалуйста. Понятно. У вас простуда.
+Dan: Can I go to work? | Мне можно на работу?
+Doctor: No, you should stay at home for three days. | Нет, вам следует побыть дома три дня.
+Doctor: Drink a lot of water and take this medicine twice a day. | Пейте много воды и принимайте это лекарство два раза в день.
+Dan: Thank you, doctor. | Спасибо, доктор.
+---
+? What is Dan's problem? | A headache and a cough. / A pain in his back. / A broken arm. | Он говорит: *I have a headache and a bad cough*.
+? When did it start? | Three days ago. / Last night. / A week ago. | Он отвечает: *Three days ago*.
+? What should he do? | Stay at home. / Go to work. / Go to hospital. | Врач советует: *you should stay at home*.
+? How often should he take the medicine? | Twice a day. / Once a day. / Every hour. | *Twice a day* — два раза в день.

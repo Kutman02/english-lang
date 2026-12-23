@@ -1,0 +1,18 @@
+# Диалог: заселение в отель
+> Checking in at the hotel
+Receptionist: Good evening. Welcome to the Park Hotel. | Добрый вечер. Добро пожаловать в отель «Парк».
+Guest: Good evening. I have a room for two nights. | Добрый вечер. У меня номер на две ночи.
+Receptionist: What is your name, please? | Как вас зовут?
+Guest: Oleg Petrov. | Олег Петров.
+Receptionist: Thank you. Can I see your passport? | Спасибо. Можно ваш паспорт?
+Guest: Here you are. | Вот, пожалуйста.
+Receptionist: Your room is 305, on the third floor. | Ваш номер 305, на третьем этаже.
+Guest: Is breakfast free? | Завтрак бесплатный?
+Receptionist: Yes, it is from seven to ten. | Да, он с семи до десяти.
+Guest: And what is the internet password? | А какой пароль от интернета?
+Receptionist: It is on this card. Enjoy your stay! | Он на этой карточке. Приятного отдыха!
+---
+? How long is the guest staying? | Two nights. / One night. / A week. | Он говорит: *a room for two nights*.
+? What does the receptionist ask for? | A passport. / A ticket. / Money. | Она просит: *Can I see your passport?*
+? When does breakfast finish? | At ten. / At seven. / At nine. | *From seven to ten* — с семи до десяти.
+? Where is the password? | On the card. / In the room. / On the wall. | Она говорит: *It is on this card*.

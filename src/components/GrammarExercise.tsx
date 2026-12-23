@@ -11,6 +11,7 @@ const tasks: Record<Drill['kind'], string> = {
   choose: 'Выберите верный вариант',
   type: 'Впишите пропущенное',
   build: 'Соберите предложение',
+  question: 'Ответьте на вопрос',
 }
 
 export default function GrammarExercise({
@@ -39,7 +40,9 @@ export default function GrammarExercise({
         {drill.kind !== 'build' && (
           <p lang="en" className="font-display text-2xl font-semibold sm:text-3xl">
             <span className="on-squared">
-              {result !== null ? (
+              {drill.kind === 'question' ? (
+                drill.sentence
+              ) : result !== null ? (
                 solution
               ) : (
                 <>
@@ -56,13 +59,15 @@ export default function GrammarExercise({
             <span className="on-squared">{note}</span>
           </p>
         )}
-        <p className={drill.kind === 'build' ? 'text-xl font-medium sm:text-2xl' : 'text-lg'}>
-          <span className="on-squared">{drill.ru}</span>
-        </p>
+        {drill.ru && (
+          <p className={drill.kind === 'build' ? 'text-xl font-medium sm:text-2xl' : 'text-lg'}>
+            <span className="on-squared">{drill.ru}</span>
+          </p>
+        )}
       </Sheet>
 
       <div className="mt-5">
-        {drill.kind === 'choose' ? (
+        {drill.kind === 'choose' || drill.kind === 'question' ? (
           <ChoiceAnswer
             options={options}
             correct={drill.answers[0]}

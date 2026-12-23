@@ -1,21 +1,20 @@
 import { useEffect } from 'react'
-import { FiBookOpen, FiEdit3, FiGrid, FiMessageCircle, FiPlay, FiSettings } from 'react-icons/fi'
+import { FiBookOpen, FiEdit3, FiFileText, FiGrid, FiPlay, FiSettings } from 'react-icons/fi'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import '../lib/install'
-import { useCanSave } from '../lib/progress'
 import { stopSpeaking } from '../lib/speech'
+import SaveWarning from './SaveWarning'
 
 const links = [
   { to: '/', label: 'Сегодня', Icon: FiGrid },
   { to: '/words', label: 'Слова', Icon: FiBookOpen },
   { to: '/grammar', label: 'Грамматика', Icon: FiEdit3 },
+  { to: '/read', label: 'Чтение', Icon: FiFileText },
   { to: '/games', label: 'Игры', Icon: FiPlay },
-  { to: '/phrases', label: 'Фразы', Icon: FiMessageCircle },
 ]
 
 export default function Layout() {
   const { pathname } = useLocation()
-  const canSave = useCanSave()
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -68,12 +67,7 @@ export default function Layout() {
         </NavLink>
       </header>
 
-      {!canSave && (
-        <p role="alert" className="mb-4 rounded-lg bg-margin-tint px-4 py-3">
-          Браузер не даёт сохранить прогресс. Выйдите из приватного режима или освободите место,
-          иначе после закрытия вкладки результаты пропадут.
-        </p>
-      )}
+      <SaveWarning />
 
       <main className="flex-1 pt-2 md:pt-4">
         <Outlet />

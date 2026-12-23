@@ -8,10 +8,11 @@ export type RuleBlock =
 
 export interface Drill {
   id: string
-  kind: 'choose' | 'type' | 'build'
+  /** question — вопрос к тексту с тремя вариантами ответа. */
+  kind: 'choose' | 'type' | 'build' | 'question'
   /** Предложение с пропуском ___ или целое, если его надо собрать. */
   sentence: string
-  /** Для choose: первый верный, остальные нет. Для type: все верные. */
+  /** Для choose и question: первый верный, остальные нет. Для type: все верные. */
   answers: string[]
   ru: string
   why: string
@@ -109,6 +110,7 @@ export const splitDrill = (drill: Drill) => {
 /** Готовое верное предложение. */
 export const solvedSentence = (drill: Drill) => {
   if (drill.kind === 'build') return drill.sentence
+  if (drill.kind === 'question') return drill.answers[0]
   const { before, after } = splitDrill(drill)
   const answer = drill.answers[0] === '—' ? '' : drill.answers[0]
   return `${before}${answer}${after}`.replace(/\s+/g, ' ').trim()

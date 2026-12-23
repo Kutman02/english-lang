@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import GrammarPractice from '../components/GrammarPractice'
 import GrammarResults from '../components/GrammarResults'
+import NextStep from '../components/NextStep'
 import { reviewDrills, type Drill } from '../lib/grammar'
 import { finishGrammar, getProgress } from '../lib/progress'
 
@@ -13,7 +14,7 @@ export default function GrammarReviewPage() {
   if (drills.length === 0) return <Navigate to="/grammar" replace />
 
   return (
-    <div className="mx-auto max-w-2xl">
+    <>
       {missed ? (
         <GrammarResults
           title={`Верно ${drills.length - missed.length} из ${drills.length}`}
@@ -24,9 +25,10 @@ export default function GrammarReviewPage() {
           }
           missed={missed}
         >
+          <NextStep />
           <button
             type="button"
-            className="btn btn-primary"
+            className="btn"
             onClick={() => {
               setDrills(reviewDrills(getProgress()))
               setMissed(null)
@@ -41,12 +43,13 @@ export default function GrammarReviewPage() {
       ) : (
         <GrammarPractice
           drills={drills}
+          exitTo="/grammar"
           onFinish={(result) => {
             finishGrammar()
             setMissed(result)
           }}
         />
       )}
-    </div>
+    </>
   )
 }

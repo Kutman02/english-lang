@@ -1,7 +1,7 @@
 import { useEffect, useEffectEvent, useState } from 'react'
 import { useProgress } from '../lib/progress'
-import type { ExerciseKind } from '../lib/session'
 import { speak } from '../lib/speech'
+import type { ExerciseKind } from '../lib/steps'
 import {
   allWords,
   makeOptions,
@@ -16,6 +16,7 @@ import {
   ChoiceAnswer,
   Feedback,
   Sheet,
+  SpeakAnswer,
   TypeAnswer,
   type Result,
 } from './answers'
@@ -34,6 +35,7 @@ const tasks: Record<ExerciseKind, string> = {
   gap: 'Вставьте пропущенное слово',
   type: 'Напишите по-английски',
   build: 'Соберите предложение',
+  speak: 'Скажите вслух',
 }
 
 const checkTyped = (value: string, word: Word) => {
@@ -50,6 +52,22 @@ function Prompt({ word, kind, solved }: { word: Word; kind: ExerciseKind; solved
   const [before, , after] = splitExample(word)
 
   if (kind === 'listen' && !solved) return <SpeakButton text={word.id} large />
+
+  if (kind === 'speak') {
+    return (
+      <>
+        <p lang="en" className="font-display text-2xl font-semibold sm:text-3xl">
+          <span className="on-squared">{word.example}</span>
+        </p>
+        <p className="text-lg">
+          <span className="on-squared">{word.exampleRu}</span>
+        </p>
+        <span className="rounded-full bg-sheet">
+          <SpeakButton text={word.example} />
+        </span>
+      </>
+    )
+  }
 
   if (kind === 'gap' || kind === 'build') {
     return (
@@ -102,7 +120,8 @@ export default function Exercise({ word, kind, onNext }: ExerciseProps) {
   const [result, setResult] = useState<Result>(null)
   const [options] = useState(() => makeOptions(word))
   const inRussian = kind === 'en-ru' || kind === 'listen'
-  const isBuild = kind === 'build'
+  /** В этих заданиях ответ — всё предложение, а не одно слово. */
+  const isSentence = kind === 'build' || kind === 'speak'
 
   const announce = useEffectEvent(() => {
     if (kind === 'listen' || (kind === 'en-ru' && autoplay)) speak(word.id)
@@ -112,7 +131,7 @@ export default function Exercise({ word, kind, onNext }: ExerciseProps) {
   const answer = (correct: boolean) => {
     if (result !== null) return
     setResult(correct)
-    if (autoplay && !inRussian) speak(isBuild || kind === 'gap' ? word.example : word.id)
+    if (autoplay && !inRussian && kind !== 'speak') speak(isSentence || kind === 'gap' ? word.example : word.id)
   }
 
   return (
@@ -130,7 +149,9 @@ export default function Exercise({ word, kind, onNext }: ExerciseProps) {
             result={result}
             onAnswer={answer}
           />
-        ) : isBuild ? (
+        ) : kind === 'speak' ? (
+          <SpeakAnswer sentence={word.example} result={result} onAnswer={answer} />
+        ) : kind === 'build' ? (
           <BuildAnswer sentence={word.example} result={result} onAnswer={answer} />
         ) : (
           <ChoiceAnswer
@@ -146,12 +167,12 @@ export default function Exercise({ word, kind, onNext }: ExerciseProps) {
       <Feedback result={result} onNext={onNext}>
         <p className="flex items-center gap-1">
           <span lang="en" className="font-display text-xl font-semibold">
-            {isBuild ? word.example : word.id}
+            {isSentence ? word.example : word.id}
           </span>
-          <SpeakButton text={isBuild ? word.example : word.id} />
+          <SpeakButton text={isSentence ? word.example : word.id} />
         </p>
-        <p>{isBuild ? word.exampleRu : word.ru}</p>
-        {!isBuild && kind !== 'gap' && (
+        <p>{isSentence ? word.exampleRu : word.ru}</p>
+        {!isSentence && kind !== 'gap' && (
           <p lang="en" className="mt-1 text-soft">
             {word.example}
           </p>

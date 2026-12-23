@@ -1,0 +1,18 @@
+# Диалог: в магазине одежды
+> At the clothes shop
+Assistant: Hello! Can I help you? | Здравствуйте! Вам помочь?
+Max: Yes, please. I need a warm jacket. | Да, пожалуйста. Мне нужна тёплая куртка.
+Assistant: What size are you? | Какой у вас размер?
+Max: Medium, I think. | Думаю, средний.
+Assistant: Try on this blue one. It is very popular. | Примерьте эту синюю. Она очень популярная.
+Max: It is nice, but it is too big. Do you have a smaller one? | Она хорошая, но слишком большая. Есть поменьше?
+Assistant: Yes, but only in black. | Да, но только чёрная.
+Max: Black is fine. How much is it? | Чёрная подойдёт. Сколько она стоит?
+Assistant: It is sixty pounds. There is a discount today. | Шестьдесят фунтов. Сегодня скидка.
+Max: Great, I'll take it. Can I pay by card? | Отлично, я возьму её. Можно оплатить картой?
+Assistant: Of course. | Конечно.
+---
+? What does Max need? | A warm jacket. / A blue shirt. / New shoes. | Он говорит: *I need a warm jacket*.
+? What is the problem with the blue jacket? | It is too big. / It is too expensive. / It is old. | Он говорит: *it is too big*.
+? What colour does he buy? | Black. / Blue. / White. | Поменьше есть только чёрная: *only in black*.
+? How does he pay? | By card. / In cash. / Online. | Он спрашивает: *Can I pay by card?*

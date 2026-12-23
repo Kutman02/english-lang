@@ -1,0 +1,16 @@
+# Моя семья
+> My family
+There are five people in my family. | В моей семье пять человек.
+My father is a driver and my mother is a teacher. | Мой отец водитель, а мама учитель.
+I have an older sister and a little brother. | У меня есть старшая сестра и маленький брат.
+My sister is married and lives in another city. | Моя сестра замужем и живёт в другом городе.
+Her husband is very funny. | Её муж очень весёлый.
+My brother is eight and he loves football. | Моему брату восемь, и он обожает футбол.
+We have a cat too. | Ещё у нас есть кошка.
+She is old and sleeps all day. | Она старая и спит весь день.
+On Sundays we have lunch together. | По воскресеньям мы обедаем вместе.
+---
+? What does the father do? | He is a driver. / He is a teacher. / He is a doctor. | В тексте: *My father is a driver*.
+? Where does the sister live? | In another city. / With her parents. / In a village. | В тексте: *lives in another city*.
+? What does the brother love? | Football. / Cats. / School. | В тексте: *he loves football*.
+? When do they have lunch together? | On Sundays. / Every day. / On Fridays. | В тексте: *On Sundays we have lunch together*.

@@ -29,15 +29,15 @@ export default function WordMap({ progress }: { progress: Progress }) {
               <Link
                 to={`/words/${topic.id}`}
                 aria-label={`${topic.title}: выучено ${levels.known}, в работе ${levels.learning} из ${topic.words.length}`}
-                className="block hover:bg-pen-tint md:grid md:grid-cols-[15rem_1fr]"
+                className="block hover:bg-pen-tint lg:grid lg:grid-cols-[15rem_1fr]"
               >
-                <span className="flex items-center justify-between gap-2 px-2 pt-2 pb-1 text-sm leading-none md:border-r-2 md:h-0 md:min-h-full md:border-margin md:px-3 md:py-0">
+                <span className="flex items-center justify-between gap-2 px-2 pt-2 pb-1 text-sm leading-none lg:border-r-2 lg:h-0 lg:min-h-full lg:border-margin lg:px-3 lg:py-0">
                   <span className="truncate leading-normal">{topic.title}</span>
                   <span className="text-soft tabular-nums">
                     {levels.known > 0 ? levels.known : ''}
                   </span>
                 </span>
-                <span className="grid grid-cols-[repeat(40,minmax(0,1fr))] border-t border-grid md:border-t-0">
+                <span className="grid grid-cols-[repeat(40,minmax(0,1fr))] border-t border-grid lg:border-t-0">
                   {topic.words.map((word) => (
                     <span
                       key={word.id}
