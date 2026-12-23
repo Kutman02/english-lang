@@ -1,0 +1,41 @@
+# Чувства и характер
+happy|ˈhæpi|счастливый, довольный|I am happy to see you.|Я рад тебя видеть.
+sad|sæd|грустный|This is a sad song.|Это грустная песня.
+angry|ˈæŋɡri|злой, сердитый|Why are you angry?|Почему ты злишься?
+afraid|əˈfreɪd|испуганный, бояться|She is afraid of dogs.|Она боится собак.
+worried|ˈwʌrid|обеспокоенный|My mother is worried about me.|Моя мама беспокоится обо мне.
+surprised|səˈpraɪzd|удивлённый|I am surprised to see you.|Я удивлён видеть тебя.
+bored|bɔːd|скучающий|I am bored at home.|Мне скучно дома.
+excited|ɪkˈsaɪtɪd|взволнованный, в восторге|The children are excited.|Дети в восторге.
+nervous|ˈnɜːvəs|нервный|I am nervous before the exam.|Я нервничаю перед экзаменом.
+calm|kɑːm|спокойный|Be calm, please.|Будьте спокойны, пожалуйста.
+lonely|ˈləʊnli|одинокий (чувство)|He feels lonely in a new city.|Ему одиноко в новом городе.
+proud|praʊd|гордый|I am proud of you.|Я горжусь тобой.
+shy|ʃaɪ|застенчивый|My daughter is shy.|Моя дочь застенчивая.
+kind|kaɪnd|добрый; вид, сорт|You are very kind.|Вы очень добры.
+friendly|ˈfrendli|дружелюбный|People here are friendly.|Люди здесь дружелюбные.
+polite|pəˈlaɪt|вежливый|Be polite to guests.|Будь вежлив с гостями.
+rude|ruːd|грубый|Don't be rude!|Не груби!
+funny|ˈfʌni|смешной, забавный|This video is funny.|Это видео смешное.
+serious|ˈsɪəriəs|серьёзный|Our teacher is serious.|Наш учитель серьёзный.
+clever|ˈklevə|умный|She is a clever girl.|Она умная девочка.
+stupid|ˈstjuːpɪd|глупый|It was a stupid idea.|Это была глупая идея.
+lazy|ˈleɪzi|ленивый|My cat is very lazy.|Моя кошка очень ленивая.
+hard-working|ˌhɑːd ˈwɜːkɪŋ|трудолюбивый|He is a hard-working student.|Он трудолюбивый студент.
+honest|ˈɒnɪst|честный|He is an honest man.|Он честный человек.
+brave|breɪv|смелый|The boy is very brave.|Мальчик очень смелый.
+careful|ˈkeəfl|осторожный, внимательный|Be careful on the road.|Будь осторожен на дороге.
+patient|ˈpeɪʃnt|терпеливый; пациент|A teacher must be patient.|Учитель должен быть терпеливым.
+generous|ˈdʒenərəs|щедрый|My grandfather is generous.|Мой дедушка щедрый.
+lucky|ˈlʌki|удачливый|You are a lucky man.|Ты везучий человек.
+ready|ˈredi|готовый|Are you ready to go?|Ты готов идти?
+sure|ʃʊə|уверенный|I am sure about it.|Я в этом уверен.
+favourite|ˈfeɪvərɪt|любимый|What is your favourite food?|Какая твоя любимая еда?
+popular|ˈpɒpjələ|популярный|This song is popular now.|Эта песня сейчас популярна.
+famous|ˈfeɪməs|знаменитый, известный|He is a famous actor.|Он знаменитый актёр.
+rich|rɪtʃ|богатый|Her uncle is very rich.|Её дядя очень богатый.
+poor|pɔː|бедный|They were poor but happy.|Они были бедны, но счастливы.
+safe|seɪf|безопасный|This city is safe.|Этот город безопасный.
+strange|streɪndʒ|странный|I hear a strange sound.|Я слышу странный звук.
+feeling|ˈfiːlɪŋ|чувство|It is a good feeling.|Это хорошее чувство.
+mood|muːd|настроение|I am in a good mood today.|У меня сегодня хорошее настроение.

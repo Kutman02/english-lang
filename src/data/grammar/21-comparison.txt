@@ -1,0 +1,24 @@
+# Больше, лучше, самый: сравнение
+> big, bigger, the biggest
+Короткие слова получают *-er* и *-est*, длинные — *more* и *the most*. Перед «самый» ставим *the*.
+| cheap | cheaper | the cheapest
+| big | bigger | the biggest
+| easy | easier | the easiest
+| expensive | more expensive | the most expensive
+Три слова меняются по-своему:
+| good | better | the best
+| bad | worse | the worst
+| far | further | the furthest
+«Чем» — это *than*: *My car is older than your car.*
+Если одинаковы, говорим *as … as*: *He is as tall as his father.*
++ This hotel is cheaper than that one. | Эта гостиница дешевле той.
++ It is the most interesting book here. | Это самая интересная книга здесь.
+---
+? My room is ___ than your room. | bigger / more big / biggest | Моя комната больше твоей. | Короткое слово: *-er*, согласная удваивается.
+? This phone is ___ than my old one. | more expensive / expensiver / most expensive | Этот телефон дороже моего старого. | Длинное слово: *more expensive*.
+? She is the ___ student in the class. | best / better / goodest | Она лучшая ученица в классе. | *Good — better — the best*.
+? He is taller ___ his brother. | than / that / as | Он выше своего брата. | «Чем» — *than*.
+= English is ___ (easy) than Chinese. | easier | Английский легче китайского. | *y* превращается в *-ier*.
+= Today the weather is ___ (bad) than yesterday. | worse | Сегодня погода хуже, чем вчера. | *Bad — worse*.
+~ This is the oldest building in the city. | Это самое старое здание в городе. | «Самый» — *the* + *-est*.
+~ The train is faster than the bus. | Поезд быстрее автобуса. | *Faster than* — «быстрее, чем».

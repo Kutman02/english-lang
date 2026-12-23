@@ -1,0 +1,41 @@
+# Где, когда, как
+in|ɪn|в, внутри (предлог)|The milk is in the fridge.|Молоко в холодильнике.
+on|ɒn|на|The cat is on the chair.|Кошка на стуле.
+at|æt|у, в (место, время)|I am at the bus stop.|Я на остановке.
+under|ˈʌndə|под|The dog is under the table.|Собака под столом.
+over|ˈəʊvə|над, через|The plane is over the city.|Самолёт над городом.
+behind|bɪˈhaɪnd|позади, за|The garden is behind the house.|Сад за домом.
+in front of|ɪn ˈfrʌnt əv|перед (о месте)|The car is in front of the house.|Машина перед домом.
+between|bɪˈtwiːn|между|The bank is between two shops.|Банк между двумя магазинами.
+next to|ˈnekst tə|рядом с|Sit next to me.|Сядь рядом со мной.
+near|nɪə|возле, близко|I live near the school.|Я живу возле школы.
+far|fɑː|далеко|The station is far from here.|Вокзал далеко отсюда.
+inside|ɪnˈsaɪd|внутри|It is warm inside.|Внутри тепло.
+outside|ˌaʊtˈsaɪd|снаружи, на улице|It is cold outside.|На улице холодно.
+here|hɪə|здесь, сюда|I work here.|Я здесь работаю.
+there|ðeə|там, туда|My house is there.|Мой дом там.
+left|left|левый, налево|Turn left at the bank.|Поверните налево у банка.
+right|raɪt|правый, направо; верный|The toilet is on the right.|Туалет справа.
+up|ʌp|вверх|Look up at the sky.|Посмотри вверх на небо.
+down|daʊn|вниз|Sit down, please.|Садитесь, пожалуйста.
+from|frɒm|из, от|I am from Kyrgyzstan.|Я из Кыргызстана.
+to|tuː|к, в (направление)|We go to school by bus.|Мы ездим в школу на автобусе.
+with|wɪð|с, вместе с|Tea with milk, please.|Чай с молоком, пожалуйста.
+without|wɪˈðaʊt|без|Coffee without sugar, please.|Кофе без сахара, пожалуйста.
+for|fɔː|для|This gift is for you.|Этот подарок для тебя.
+about|əˈbaʊt|о, про; около|This book is about animals.|Эта книга о животных.
+before|bɪˈfɔː|до, перед (о времени)|Wash your hands before lunch.|Мой руки перед обедом.
+after|ˈɑːftə|после|I am free after work.|Я свободен после работы.
+always|ˈɔːlweɪz|всегда|She is always happy.|Она всегда счастлива.
+usually|ˈjuːʒuəli|обычно|I usually get up at seven.|Я обычно встаю в семь.
+often|ˈɒfn|часто|We often go to the cinema.|Мы часто ходим в кино.
+sometimes|ˈsʌmtaɪmz|иногда|Sometimes I work at home.|Иногда я работаю дома.
+never|ˈnevə|никогда|I never drink coffee.|Я никогда не пью кофе.
+already|ɔːlˈredi|уже|I am already here.|Я уже здесь.
+soon|suːn|скоро|See you soon!|До скорого!
+later|ˈleɪtə|позже|I will do it later.|Я сделаю это позже.
+and|ænd|и|I like tea and coffee.|Я люблю чай и кофе.
+but|bʌt|но|It is small but nice.|Он маленький, но милый.
+or|ɔː|или|Tea or coffee?|Чай или кофе?
+because|bɪˈkɒz|потому что|I am happy because it is Friday.|Я рад, потому что сегодня пятница.
+if|ɪf|если|Call me if you need help.|Позвони мне, если нужна помощь.

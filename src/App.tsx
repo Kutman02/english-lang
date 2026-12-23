@@ -1,38 +1,34 @@
 import { Navigate, Route, Routes } from 'react-router-dom'
-import { STORAGE_KEYS } from './constants/storageKeys'
-import {
-  DEFAULT_APP_MODE,
-  getPathByMode,
-  isAppMode,
-  type AppMode,
-} from './constants/navigation'
-import LearnPage from './features/learn/LearnPage'
-import PracticePage from './features/practice/PracticePage'
-import SimulationPage from './features/simulation/SimulationPage'
-import VocabularyPage from './features/vocabulary/VocabularyPage'
-import { useLocalStorageState } from './hooks/useLocalStorageState'
-import AppLayout from './layouts/AppLayout'
+import Layout from './components/Layout'
+import GamePage from './pages/GamePage'
+import GamesPage from './pages/GamesPage'
+import GrammarPage from './pages/GrammarPage'
+import GrammarReviewPage from './pages/GrammarReviewPage'
+import HomePage from './pages/HomePage'
+import LessonPage from './pages/LessonPage'
+import PhrasesPage from './pages/PhrasesPage'
+import SettingsPage from './pages/SettingsPage'
+import StudyPage from './pages/StudyPage'
+import TopicPage from './pages/TopicPage'
+import WordsPage from './pages/WordsPage'
 
-function App() {
-  const [savedMode] = useLocalStorageState<AppMode>(
-    STORAGE_KEYS.appMode,
-    DEFAULT_APP_MODE,
-    { validate: isAppMode },
-  )
-  const homePath = getPathByMode(savedMode)
-
+export default function App() {
   return (
     <Routes>
-      <Route element={<AppLayout />}>
-        <Route index element={<Navigate to={homePath} replace />} />
-        <Route path="learn" element={<LearnPage />} />
-        <Route path="practice" element={<PracticePage />} />
-        <Route path="simulation" element={<SimulationPage />} />
-        <Route path="vocabulary" element={<VocabularyPage />} />
-        <Route path="*" element={<Navigate to={homePath} replace />} />
+      <Route element={<Layout />}>
+        <Route index element={<HomePage />} />
+        <Route path="study" element={<StudyPage />} />
+        <Route path="words" element={<WordsPage />} />
+        <Route path="words/:topicId" element={<TopicPage />} />
+        <Route path="grammar" element={<GrammarPage />} />
+        <Route path="grammar/review" element={<GrammarReviewPage />} />
+        <Route path="grammar/:lessonId" element={<LessonPage />} />
+        <Route path="games" element={<GamesPage />} />
+        <Route path="games/:gameId" element={<GamePage />} />
+        <Route path="phrases" element={<PhrasesPage />} />
+        <Route path="settings" element={<SettingsPage />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Route>
     </Routes>
   )
 }
-
-export default App

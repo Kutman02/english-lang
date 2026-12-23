@@ -1,70 +1,67 @@
-import type { DialogueScenario } from '../types/phrase'
+export interface Line {
+  speaker: 'guest' | 'waiter'
+  en: string
+  ru: string
+}
 
-export const dialogues: DialogueScenario[] = [
+export interface Dialogue {
+  title: string
+  lines: Line[]
+}
+
+export const dialogues: Dialogue[] = [
   {
-    id: 1,
     title: 'Приветствие и посадка',
-    scenario: 'greeting',
-    turns: [
-      { speaker: 'guest', text: 'Hi, do you have a table for two?' },
-      { speaker: 'waiter', text: 'Good evening. Yes, we do.' },
-      { speaker: 'guest', text: 'Thank you' },
-      { speaker: 'waiter', text: 'Please come this way.' },
+    lines: [
+      { speaker: 'guest', en: 'Hi, do you have a table for two?', ru: 'Здравствуйте, у вас есть столик на двоих?' },
+      { speaker: 'waiter', en: 'Good evening. Yes, we do.', ru: 'Добрый вечер. Да, есть.' },
+      { speaker: 'guest', en: 'Thank you.', ru: 'Спасибо.' },
+      { speaker: 'waiter', en: 'Please come this way.', ru: 'Проходите сюда, пожалуйста.' },
     ],
   },
   {
-    id: 2,
     title: 'Заказ напитков',
-    scenario: 'drink',
-    turns: [
-      { speaker: 'guest', text: 'Could I have a beer, please?' },
-      { speaker: 'waiter', text: 'Of course. One beer.' },
-      { speaker: 'guest', text: 'No ice, please.' },
-      { speaker: 'waiter', text: 'No problem. I will bring it right away.' },
+    lines: [
+      { speaker: 'guest', en: 'Could I have a beer, please?', ru: 'Можно мне пиво, пожалуйста?' },
+      { speaker: 'waiter', en: 'Of course. One beer.', ru: 'Конечно. Одно пиво.' },
+      { speaker: 'guest', en: 'No ice, please.', ru: 'Без льда, пожалуйста.' },
+      { speaker: 'waiter', en: 'No problem. I will bring it right away.', ru: 'Без проблем. Сейчас принесу.' },
     ],
   },
   {
-    id: 3,
     title: 'Основной заказ',
-    scenario: 'service',
-    turns: [
-      { speaker: 'guest', text: 'Could we have the menu, please?' },
-      { speaker: 'waiter', text: 'Of course, here is the menu.' },
-      { speaker: 'guest', text: 'Could we order now?' },
-      { speaker: 'waiter', text: 'Yes, I am ready to take your order.' },
+    lines: [
+      { speaker: 'guest', en: 'Could we have the menu, please?', ru: 'Можно нам меню, пожалуйста?' },
+      { speaker: 'waiter', en: 'Of course, here is the menu.', ru: 'Конечно, вот меню.' },
+      { speaker: 'guest', en: 'Could we order now?', ru: 'Можно сделать заказ?' },
+      { speaker: 'waiter', en: 'Yes, I am ready to take your order.', ru: 'Да, я готов принять ваш заказ.' },
     ],
   },
   {
-    id: 4,
-    title: 'Счет и оплата',
-    scenario: 'service',
-    turns: [
-      { speaker: 'guest', text: 'Can you bring the bill?' },
-      { speaker: 'waiter', text: 'Sure, I will bring the bill.' },
-      { speaker: 'guest', text: 'Can we pay by card?' },
-      { speaker: 'waiter', text: 'Yes, card payment is available.' },
+    title: 'Счёт и оплата',
+    lines: [
+      { speaker: 'guest', en: 'Can you bring the bill?', ru: 'Можете принести счёт?' },
+      { speaker: 'waiter', en: 'Sure, I will bring the bill.', ru: 'Конечно, я принесу счёт.' },
+      { speaker: 'guest', en: 'Can we pay by card?', ru: 'Можно оплатить картой?' },
+      { speaker: 'waiter', en: 'Yes, card payment is available.', ru: 'Да, можно оплатить картой.' },
     ],
   },
   {
-    id: 5,
     title: 'Проблема с блюдом',
-    scenario: 'problem',
-    turns: [
-      { speaker: 'guest', text: 'This dish is cold.' },
-      { speaker: 'waiter', text: 'I am sorry, I will replace it right away.' },
-      { speaker: 'guest', text: 'Thank you' },
-      { speaker: 'waiter', text: "You're welcome." },
+    lines: [
+      { speaker: 'guest', en: 'This dish is cold.', ru: 'Это блюдо холодное.' },
+      { speaker: 'waiter', en: 'I am sorry, I will replace it right away.', ru: 'Извините, я сразу его заменю.' },
+      { speaker: 'guest', en: 'Thank you.', ru: 'Спасибо.' },
+      { speaker: 'waiter', en: "You're welcome.", ru: 'Пожалуйста.' },
     ],
   },
   {
-    id: 6,
     title: 'Когда не расслышали',
-    scenario: 'understanding',
-    turns: [
-      { speaker: 'guest', text: 'Could you say that again, please?' },
-      { speaker: 'waiter', text: 'Of course, I will repeat it.' },
-      { speaker: 'guest', text: 'Could you speak more slowly, please?' },
-      { speaker: 'waiter', text: 'Sure, I will speak more slowly.' },
+    lines: [
+      { speaker: 'guest', en: 'Could you say that again, please?', ru: 'Повторите, пожалуйста.' },
+      { speaker: 'waiter', en: 'Of course, I will repeat it.', ru: 'Конечно, я повторю.' },
+      { speaker: 'guest', en: 'Could you speak more slowly, please?', ru: 'Говорите, пожалуйста, помедленнее.' },
+      { speaker: 'waiter', en: 'Sure, I will speak more slowly.', ru: 'Конечно, я буду говорить медленнее.' },
     ],
   },
 ]

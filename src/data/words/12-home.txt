@@ -1,0 +1,41 @@
+# Дом
+house|haʊs|дом (здание)|They have a big house.|У них большой дом.
+home|həʊm|дом (родной), домой|I want to go home.|Я хочу домой.
+flat|flæt|квартира|My flat is small.|Моя квартира маленькая.
+room|ruːm|комната|This room is very light.|Эта комната очень светлая.
+kitchen|ˈkɪtʃɪn|кухня|Mum is in the kitchen.|Мама на кухне.
+bedroom|ˈbedruːm|спальня|My bedroom is quiet.|Моя спальня тихая.
+bathroom|ˈbɑːθruːm|ванная комната|Where is the bathroom?|Где ванная комната?
+living room|ˈlɪvɪŋ ruːm|гостиная|We watch TV in the living room.|Мы смотрим телевизор в гостиной.
+toilet|ˈtɔɪlət|туалет|Where is the toilet, please?|Скажите, пожалуйста, где туалет?
+hall|hɔːl|прихожая, зал|Leave your shoes in the hall.|Оставьте обувь в прихожей.
+garden|ˈɡɑːdn|сад|There are roses in the garden.|В саду розы.
+garage|ˈɡærɑːʒ|гараж|The car is in the garage.|Машина в гараже.
+balcony|ˈbælkəni|балкон|I drink coffee on the balcony.|Я пью кофе на балконе.
+door|dɔː|дверь|Close the door, please.|Закройте дверь, пожалуйста.
+window|ˈwɪndəʊ|окно|The window is open.|Окно открыто.
+wall|wɔːl|стена|There is a map on the wall.|На стене карта.
+floor|flɔː|пол; этаж|The cat sleeps on the floor.|Кошка спит на полу.
+roof|ruːf|крыша|The roof of the house is red.|Крыша дома красная.
+ceiling|ˈsiːlɪŋ|потолок|The ceiling is white.|Потолок белый.
+stairs|steəz|лестница|Take the stairs.|Поднимитесь по лестнице.
+lift|lɪft|лифт; поднимать|The lift doesn't work.|Лифт не работает.
+key|kiː|ключ|I have the key to the flat.|У меня есть ключ от квартиры.
+lock|lɒk|запирать; замок|Lock the door at night.|Запирай дверь на ночь.
+furniture|ˈfɜːnɪtʃə|мебель|We need new furniture.|Нам нужна новая мебель.
+bed|bed|кровать|My bed is very soft.|Моя кровать очень мягкая.
+sofa|ˈsəʊfə|диван|He sleeps on the sofa.|Он спит на диване.
+chair|tʃeə|стул|This chair is broken.|Этот стул сломан.
+armchair|ˈɑːmtʃeə|кресло|Grandfather sits in his armchair.|Дедушка сидит в своём кресле.
+desk|desk|письменный стол|My computer is on the desk.|Мой компьютер на письменном столе.
+shelf|ʃelf|полка|The books are on the shelf.|Книги на полке.
+wardrobe|ˈwɔːdrəʊb|шкаф для одежды|My coat is in the wardrobe.|Моё пальто в шкафу.
+cupboard|ˈkʌbəd|шкафчик (кухонный)|The cups are in the cupboard.|Чашки в шкафчике.
+mirror|ˈmɪrə|зеркало|She looks in the mirror.|Она смотрит в зеркало.
+carpet|ˈkɑːpɪt|ковёр|This carpet is from Iran.|Этот ковёр из Ирана.
+curtain|ˈkɜːtn|занавеска, штора|Open the curtain, please.|Открой штору, пожалуйста.
+lamp|læmp|лампа|There is a lamp on my desk.|На моём столе лампа.
+light|laɪt|свет; лёгкий, светлый|The light is on.|Свет включён.
+picture|ˈpɪktʃə|картина, картинка|I like this picture.|Мне нравится эта картина.
+corner|ˈkɔːnə|угол|The lamp is in the corner.|Лампа в углу.
+rent|rent|снимать, арендовать; аренда|We rent a flat in the centre.|Мы снимаем квартиру в центре.

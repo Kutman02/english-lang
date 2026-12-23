@@ -1,0 +1,41 @@
+# Еда
+food|fuːd|еда|The food here is good.|Еда здесь хорошая.
+bread|bred|хлеб|I buy bread every day.|Я покупаю хлеб каждый день.
+butter|ˈbʌtə|сливочное масло|I like bread and butter.|Я люблю хлеб с маслом.
+cheese|tʃiːz|сыр|This cheese is from France.|Этот сыр из Франции.
+egg|eɡ|яйцо|I eat an egg for breakfast.|Я ем яйцо на завтрак.
+milk|mɪlk|молоко|The baby drinks milk.|Малыш пьёт молоко.
+meat|miːt|мясо|He doesn't eat meat.|Он не ест мясо.
+chicken|ˈtʃɪkɪn|курица (мясо)|I want chicken with rice.|Я хочу курицу с рисом.
+beef|biːf|говядина|Is this beef or chicken?|Это говядина или курица?
+fish|fɪʃ|рыба|We eat fish on Thursday.|Мы едим рыбу в четверг.
+sausage|ˈsɒsɪdʒ|колбаса, сосиска|The dog has my sausage.|Моя сосиска у собаки.
+rice|raɪs|рис|Rice is cheap here.|Рис здесь дешёвый.
+pasta|ˈpæstə|паста, макароны|Italians love pasta.|Итальянцы любят пасту.
+soup|suːp|суп|This soup is very hot.|Этот суп очень горячий.
+salad|ˈsæləd|салат|I will have a salad.|Я возьму салат.
+potato|pəˈteɪtəʊ|картофель|There is one potato in the bag.|В пакете одна картофелина.
+tomato|təˈmɑːtəʊ|помидор|This tomato is red.|Этот помидор красный.
+cucumber|ˈkjuːkʌmbə|огурец|Cut the cucumber, please.|Порежь огурец, пожалуйста.
+onion|ˈʌnjən|лук|I don't like onion in salad.|Я не люблю лук в салате.
+carrot|ˈkærət|морковь|The rabbit eats a carrot.|Кролик ест морковку.
+cabbage|ˈkæbɪdʒ|капуста|We need cabbage for the soup.|Нам нужна капуста для супа.
+pepper|ˈpepə|перец|Add some pepper.|Добавь немного перца.
+garlic|ˈɡɑːlɪk|чеснок|Garlic is good for you.|Чеснок полезен.
+mushroom|ˈmʌʃrʊm|гриб|I like mushroom soup.|Я люблю грибной суп.
+bean|biːn|фасоль, боб|I like bean soup.|Я люблю фасолевый суп.
+fruit|fruːt|фрукты, фрукт|Eat more fruit.|Ешь больше фруктов.
+apple|ˈæpl|яблоко|I eat an apple every day.|Я ем яблоко каждый день.
+banana|bəˈnɑːnə|банан|The banana is yellow.|Банан жёлтый.
+orange|ˈɒrɪndʒ|апельсин; оранжевый|I want an orange.|Я хочу апельсин.
+lemon|ˈlemən|лимон|Tea with lemon, please.|Чай с лимоном, пожалуйста.
+grape|ɡreɪp|виноград|This is grape juice.|Это виноградный сок.
+strawberry|ˈstrɔːbəri|клубника|I love strawberry ice cream.|Я люблю клубничное мороженое.
+watermelon|ˈwɔːtəmelən|арбуз|Watermelon is sweet in August.|В августе арбуз сладкий.
+nut|nʌt|орех|This nut is very hard.|Этот орех очень твёрдый.
+salt|sɔːlt|соль|Pass me the salt, please.|Передай мне соль, пожалуйста.
+sugar|ˈʃʊɡə|сахар|I drink tea without sugar.|Я пью чай без сахара.
+oil|ɔɪl|растительное масло; нефть|Put some oil in the pan.|Налей немного масла на сковороду.
+honey|ˈhʌni|мёд|I like tea with honey.|Я люблю чай с мёдом.
+cake|keɪk|торт, пирожное|She makes a cake for him.|Она делает для него торт.
+chocolate|ˈtʃɒklət|шоколад|Children love chocolate.|Дети любят шоколад.

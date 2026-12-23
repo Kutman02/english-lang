@@ -1,0 +1,41 @@
+# Кафе и напитки
+water|ˈwɔːtə|вода|Can I have some water?|Можно мне воды?
+tea|tiː|чай|I drink tea in the morning.|Я пью чай утром.
+coffee|ˈkɒfi|кофе|One coffee, please.|Один кофе, пожалуйста.
+juice|dʒuːs|сок|I want orange juice.|Я хочу апельсиновый сок.
+wine|waɪn|вино|This wine is from Italy.|Это вино из Италии.
+beer|bɪə|пиво|He drinks beer with friends.|Он пьёт пиво с друзьями.
+ice|aɪs|лёд|No ice, please.|Без льда, пожалуйста.
+breakfast|ˈbrekfəst|завтрак|Breakfast is at eight.|Завтрак в восемь.
+lunch|lʌntʃ|обед|We have lunch at one.|Мы обедаем в час.
+dinner|ˈdɪnə|ужин|Dinner is ready!|Ужин готов!
+meal|miːl|приём пищи, еда|Enjoy your meal!|Приятного аппетита!
+snack|snæk|перекус|I need a small snack.|Мне нужен небольшой перекус.
+restaurant|ˈrestrɒnt|ресторан|This restaurant is expensive.|Этот ресторан дорогой.
+café|ˈkæfeɪ|кафе|Let's meet at the café.|Давай встретимся в кафе.
+menu|ˈmenjuː|меню|Can I see the menu?|Можно посмотреть меню?
+waiter|ˈweɪtə|официант|The waiter brings the food.|Официант приносит еду.
+bill|bɪl|счёт|Can we have the bill, please?|Можно нам счёт, пожалуйста?
+tip|tɪp|чаевые; совет|He always leaves a tip.|Он всегда оставляет чаевые.
+table|ˈteɪbl|стол|A table for two, please.|Столик на двоих, пожалуйста.
+order|ˈɔːdə|заказывать; заказ|I want to order a pizza.|Я хочу заказать пиццу.
+dish|dɪʃ|блюдо|This dish is very good.|Это блюдо очень хорошее.
+dessert|dɪˈzɜːt|десерт|What do you want for dessert?|Что вы хотите на десерт?
+ice cream|ˌaɪs ˈkriːm|мороженое|I love ice cream in summer.|Летом я люблю мороженое.
+pizza|ˈpiːtsə|пицца|We eat pizza on Friday.|Мы едим пиццу в пятницу.
+sandwich|ˈsænwɪdʒ|бутерброд, сэндвич|I have a cheese sandwich.|У меня бутерброд с сыром.
+burger|ˈbɜːɡə|бургер|This burger is too big.|Этот бургер слишком большой.
+chips|tʃɪps|картофель фри|Fish and chips, please.|Рыбу с картофелем фри, пожалуйста.
+sauce|sɔːs|соус|Do you have tomato sauce?|У вас есть томатный соус?
+cup|kʌp|чашка|I want a cup of tea.|Я хочу чашку чая.
+glass|ɡlɑːs|стакан; стекло|Give me a glass of water.|Дайте мне стакан воды.
+plate|pleɪt|тарелка|The plate is hot.|Тарелка горячая.
+bowl|bəʊl|миска|I eat a bowl of soup.|Я ем миску супа.
+fork|fɔːk|вилка|I need a clean fork.|Мне нужна чистая вилка.
+knife|naɪf|нож|This knife is dangerous.|Этот нож опасный.
+spoon|spuːn|ложка|Eat your soup with a spoon.|Ешь суп ложкой.
+napkin|ˈnæpkɪn|салфетка|Can I have a napkin?|Можно мне салфетку?
+bottle|ˈbɒtl|бутылка|Buy a bottle of milk.|Купи бутылку молока.
+hungry|ˈhʌŋɡri|голодный|I am very hungry.|Я очень голоден.
+thirsty|ˈθɜːsti|хотеть пить, испытывать жажду|Are you thirsty?|Ты хочешь пить?
+delicious|dɪˈlɪʃəs|вкусный|This cake is delicious!|Этот торт очень вкусный!

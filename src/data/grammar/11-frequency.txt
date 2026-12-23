@@ -1,0 +1,22 @@
+# Всегда, часто, никогда: место в предложении
+> I always drink tea.
+Слова, которые говорят «как часто», стоят перед обычным глаголом:
+| always | всегда | I always get up early.
+| usually | обычно | He usually walks to work.
+| often | часто | We often cook at home.
+| sometimes | иногда | I sometimes play chess.
+| never | никогда | She never eats meat.
+Но после глагола *to be*: *He is always late.*
+С *never* второе «не» лишнее: *I never smoke*, дословно «я никогда курю».
+Выражения *every day*, *once a week*, *on Fridays* ставим в конец.
++ They are never at home. | Их никогда нет дома.
++ I go to the gym twice a week. | Я хожу в спортзал два раза в неделю.
+---
+? I ___ coffee. | never drink / don't never drink / drink never | Я никогда не пью кофе. | *Never* уже значит «не» и стоит перед глаголом.
+? She ___ late. | is always / always is / always | Она всегда опаздывает. | После *to be*: *is always*.
+? He ___ to work. | usually walks / walks usually / is usually walk | Он обычно ходит на работу пешком. | *Usually* стоит перед обычным глаголом.
+? We go to the cinema ___. | once a month / always / never | Мы ходим в кино раз в месяц. | В конце стоят выражения вроде *once a month*.
+= I am ___ tired after work. (всегда) | always | Я всегда устаю после работы. | «Всегда» — *always*, после *am*.
+= They ___ eat fish. (часто) | often | Они часто едят рыбу. | «Часто» — *often*, перед глаголом.
+~ My brother never does his homework. | Мой брат никогда не делает домашнее задание. | *Never* перед глаголом, глагол с *-s*.
+~ I read a book every day. | Я читаю книгу каждый день. | *Every day* ставим в конец.

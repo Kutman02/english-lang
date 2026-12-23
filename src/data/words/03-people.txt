@@ -1,0 +1,41 @@
+# Люди и семья
+family|ˈfæməli|семья|I have a big family.|У меня большая семья.
+mother|ˈmʌðə|мать, мама|My mother is a doctor.|Моя мама врач.
+father|ˈfɑːðə|отец, папа|His father works a lot.|Его отец много работает.
+parents|ˈpeərənts|родители|My parents live in a village.|Мои родители живут в деревне.
+son|sʌn|сын|Their son is five years old.|Их сыну пять лет.
+daughter|ˈdɔːtə|дочь|Her daughter goes to school.|Её дочь ходит в школу.
+brother|ˈbrʌðə|брат|My brother plays football.|Мой брат играет в футбол.
+sister|ˈsɪstə|сестра|My sister is a student.|Моя сестра студентка.
+husband|ˈhʌzbənd|муж|Her husband is a driver.|Её муж водитель.
+wife|waɪf|жена|His wife cooks very well.|Его жена очень хорошо готовит.
+grandmother|ˈɡrænmʌðə|бабушка|My grandmother is seventy.|Моей бабушке семьдесят.
+grandfather|ˈɡrænfɑːðə|дедушка|My grandfather reads every day.|Мой дедушка читает каждый день.
+uncle|ˈʌŋkl|дядя|My uncle has a farm.|У моего дяди есть ферма.
+aunt|ɑːnt|тётя|My aunt lives in Moscow.|Моя тётя живёт в Москве.
+cousin|ˈkʌzn|двоюродный брат, двоюродная сестра|My cousin is my best friend.|Мой двоюродный брат — мой лучший друг.
+child|tʃaɪld|ребёнок|The child is asleep.|Ребёнок спит.
+baby|ˈbeɪbi|младенец, малыш|The baby is very small.|Малыш совсем маленький.
+boy|bɔɪ|мальчик|The boy has a red ball.|У мальчика красный мяч.
+girl|ɡɜːl|девочка, девушка|That girl is my sister.|Та девочка — моя сестра.
+man|mæn|мужчина|The man is tall.|Мужчина высокий.
+woman|ˈwʊmən|женщина|This woman is our manager.|Эта женщина — наш менеджер.
+person|ˈpɜːsn|человек|He is a good person.|Он хороший человек.
+people|ˈpiːpl|люди|There are many people here.|Здесь много людей.
+friend|frend|друг|Tom is my old friend.|Том мой старый друг.
+neighbour|ˈneɪbə|сосед|Our neighbour has two dogs.|У нашего соседа две собаки.
+guest|ɡest|гость|We have a guest today.|У нас сегодня гость.
+adult|ˈædʌlt|взрослый|One ticket for an adult, please.|Один билет для взрослого, пожалуйста.
+teenager|ˈtiːneɪdʒə|подросток|My son is a teenager.|Мой сын подросток.
+boyfriend|ˈbɔɪfrend|парень (в паре)|Her boyfriend is from Spain.|Её парень из Испании.
+girlfriend|ˈɡɜːlfrend|девушка (в паре)|His girlfriend is very nice.|Его девушка очень милая.
+love|lʌv|любить; любовь|I love my family.|Я люблю свою семью.
+marry|ˈmæri|жениться, выходить замуж|They want to marry in May.|Они хотят пожениться в мае.
+married|ˈmærid|женатый, замужем|Are you married?|Вы женаты?
+single|ˈsɪŋɡl|одинокий, не в браке|My brother is single.|Мой брат не женат.
+young|jʌŋ|молодой|She is very young.|Она очень молодая.
+old|əʊld|старый|This is an old house.|Это старый дом.
+age|eɪdʒ|возраст|We are the same age.|Мы одного возраста.
+birthday|ˈbɜːθdeɪ|день рождения|Happy birthday, Kate!|С днём рождения, Кейт!
+wedding|ˈwedɪŋ|свадьба|Their wedding is in June.|Их свадьба в июне.
+together|təˈɡeðə|вместе|We live together.|Мы живём вместе.

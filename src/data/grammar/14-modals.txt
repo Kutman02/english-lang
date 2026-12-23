@@ -1,0 +1,19 @@
+# Can, must, should
+> I can swim. You should rest.
+Эти глаголы одинаковы для всех и не получают *-s*. После них глагол стоит в обычной форме, без *to*.
+| can | могу, умею | She can swim.
+| must | должен, обязан | You must stop.
+| should | стоит, следует | You should sleep more.
+«Не» добавляем прямо к ним: *can't*, *mustn't* (нельзя), *shouldn't* (не стоит).
+В вопросе они идут первыми: *Can you help me?*
++ He can't drive. | Он не умеет водить машину.
++ Should I call her? | Мне стоит ей позвонить?
+---
+? She ___ very well. | can sing / cans sing / can sings | Она умеет очень хорошо петь. | Ни *can*, ни глагол после него не получают *-s*.
+? You look ill. You ___ see a doctor. | should / can't / shouldn't | Ты выглядишь больным. Тебе стоит сходить к врачу. | Совет — это *should*.
+? I must ___ now. | go / to go / going | Я должен сейчас идти. | После *must* глагол без *to*.
+? You ___ smoke here. | mustn't / don't must / not must | Здесь нельзя курить. | «Нельзя» — *mustn't*, без помощника *do*.
+= I ___ hear you. (не могу) | can't / cannot / can not | Я тебя не слышу. | «Не могу» — *can't*.
+= ___ you help me, please? | Can / Could / Will / Would | Вы можете мне помочь? | В просьбе *can* стоит первым.
+~ Can your son swim? | Твой сын умеет плавать? | *Can*, потом кто, потом глагол.
+~ You should drink more water. | Тебе стоит пить больше воды. | После *should* сразу обычный глагол.

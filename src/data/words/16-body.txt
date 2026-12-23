@@ -1,0 +1,41 @@
+# Тело и здоровье
+body|ˈbɒdi|тело|Sport is good for the body.|Спорт полезен для тела.
+head|hed|голова|He has a hat on his head.|У него на голове шляпа.
+hair|heə|волосы|Her hair is long.|У неё длинные волосы.
+face|feɪs|лицо|Wash your face.|Умой лицо.
+eye|aɪ|глаз|My left eye hurts.|У меня болит левый глаз.
+ear|ɪə|ухо|The cat has a black ear.|У кошки чёрное ухо.
+nose|nəʊz|нос|Your nose is red.|У тебя красный нос.
+mouth|maʊθ|рот|Open your mouth, please.|Откройте рот, пожалуйста.
+tooth|tuːθ|зуб|The baby has one tooth.|У малыша один зуб.
+tongue|tʌŋ|язык (орган)|Show me your tongue.|Покажите язык.
+lip|lɪp|губа|There is blood on your lip.|У тебя на губе кровь.
+neck|nek|шея|A giraffe has a long neck.|У жирафа длинная шея.
+shoulder|ˈʃəʊldə|плечо|The bird sits on my shoulder.|Птица сидит у меня на плече.
+arm|ɑːm|рука (целиком)|He has a strong arm.|У него сильная рука.
+hand|hænd|кисть руки, рука|Give me your hand.|Дай мне руку.
+finger|ˈfɪŋɡə|палец (на руке)|She has a ring on her finger.|У неё кольцо на пальце.
+back|bæk|спина; назад|My back hurts.|У меня болит спина.
+chest|tʃest|грудь|He has a pain in his chest.|У него боль в груди.
+stomach|ˈstʌmək|живот, желудок|My stomach is full.|Мой желудок полон.
+leg|leɡ|нога (целиком)|My leg is broken.|У меня сломана нога.
+knee|niː|колено|My knee hurts when I run.|У меня болит колено, когда я бегаю.
+foot|fʊt|ступня, нога|My left foot is cold.|У меня замёрзла левая нога.
+heart|hɑːt|сердце|She has a kind heart.|У неё доброе сердце.
+blood|blʌd|кровь|Blood is red.|Кровь красная.
+skin|skɪn|кожа|The baby has soft skin.|У малыша мягкая кожа.
+bone|bəʊn|кость|The dog has a bone.|У собаки есть кость.
+doctor|ˈdɒktə|врач|I need a doctor.|Мне нужен врач.
+nurse|nɜːs|медсестра|The nurse is very kind.|Медсестра очень добрая.
+medicine|ˈmedsn|лекарство|Take this medicine twice a day.|Принимайте это лекарство дважды в день.
+pill|pɪl|таблетка|Take one pill after lunch.|Примите одну таблетку после обеда.
+pain|peɪn|боль|I have a pain in my leg.|У меня боль в ноге.
+headache|ˈhedeɪk|головная боль|I have a headache.|У меня болит голова.
+temperature|ˈtemprətʃə|температура|The child has a temperature.|У ребёнка температура.
+cold|kəʊld|холодный; простуда|I have a bad cold.|У меня сильная простуда.
+cough|kɒf|кашель; кашлять|He has a cough.|У него кашель.
+ill|ɪl|больной|She is ill today.|Она сегодня болеет.
+healthy|ˈhelθi|здоровый, полезный|Fruit is healthy food.|Фрукты — полезная еда.
+tired|ˈtaɪəd|усталый|I am tired after work.|Я устал после работы.
+strong|strɒŋ|сильный, крепкий|My father is very strong.|Мой отец очень сильный.
+weak|wiːk|слабый|I feel weak today.|Я сегодня чувствую слабость.

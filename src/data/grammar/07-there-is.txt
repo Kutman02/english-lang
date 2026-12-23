@@ -1,0 +1,19 @@
+# Где-то что-то есть: there is, there are
+> There is a bank near here.
+Когда говорим, что где-то что-то находится, начинаем с *there is* или *there are*. Место обычно стоит в конце, а по-русски мы часто с него начинаем: «В комнате есть стол» — *There is a table in the room.*
+| один предмет | there is | There is a park near here.
+| несколько | there are | There are two parks near here.
+| нет | there isn't, there aren't | There isn't a lift.
+| вопрос | Is there…? Are there…? | Is there a bank here?
+Сравните: *It is a bank* — «это банк», *There is a bank* — «там есть банк».
++ There are ten people in the shop. | В магазине десять человек.
++ Is there a hotel near the station? | Рядом с вокзалом есть гостиница?
+---
+? ___ a cat under the table. | There is / There are / It is | Под столом кошка. | Одна кошка где-то находится: *there is*.
+? ___ five rooms in the house. | There are / There is / They are | В доме пять комнат. | Комнат несколько: *there are*.
+? ___ a pharmacy near here? | Is there / There is / Are there | Здесь рядом есть аптека? | В вопросе *is* идёт первым: *Is there*.
+? There ___ any chairs in the room. | aren't / isn't / not | В комнате нет стульев. | Стульев несколько: *there aren't*.
+= There ___ a letter for you. | is / 's | Для вас есть письмо. | Письмо одно: *there is*.
+= ___ there any shops in this street? | Are | На этой улице есть магазины? | Магазинов несколько: *Are there*.
+~ There is milk in the fridge. | В холодильнике есть молоко. | Начинаем с *there is*, место ставим в конец.
+~ There are many tourists in the city. | В городе много туристов. | Туристов несколько: *there are*.

@@ -1,0 +1,20 @@
+# Глагол to be: am, is, are
+> I am, she is, they are
+По-русски мы говорим «я студент», «она дома» и глагол не ставим. По-английски глагол нужен всегда: *I am a student*, дословно «я есть студент».
+Форма зависит от того, о ком речь:
+| I | am | I am happy.
+| he, she, it | is | She is a doctor.
+| you, we, they | are | They are at home.
+В речи глагол сокращают: *I'm*, *she's*, *they're*.
++ I am from Bishkek. | Я из Бишкека.
++ My brother is tall. | Мой брат высокий.
++ We are ready. | Мы готовы.
+---
+? I ___ a student. | am / is / are | Я студент. | С *I* всегда *am*.
+? She ___ a doctor. | is / am / are | Она врач. | С *he, she, it* ставим *is*.
+? My parents ___ at home. | are / is / am | Мои родители дома. | *My parents* — это «они», поэтому *are*.
+? The coffee ___ hot. | is / are / am | Кофе горячий. | *The coffee* — это *it*, поэтому *is*.
+= We ___ good friends. | are | Мы хорошие друзья. | С *we* ставим *are*.
+= Tom ___ my brother. | is | Том мой брат. | *Tom* — это *he*, поэтому *is*.
+~ You are very kind. | Вы очень добры. | Порядок: кто, потом глагол, потом всё остальное.
+~ My phone is on the table. | Мой телефон на столе. | Глагол *is* стоит сразу после *my phone*.

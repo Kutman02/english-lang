@@ -1,0 +1,41 @@
+# Движение и действия
+walk|wɔːk|ходить пешком, гулять|I walk to work.|Я хожу на работу пешком.
+run|rʌn|бегать|I run in the park.|Я бегаю в парке.
+stand|stænd|стоять|Stand here, please.|Стойте здесь, пожалуйста.
+sit|sɪt|сидеть|You can sit here.|Вы можете сесть здесь.
+lie|laɪ|лежать; лгать|I want to lie on the sofa.|Я хочу лежать на диване.
+jump|dʒʌmp|прыгать|Cats can jump very high.|Кошки могут прыгать очень высоко.
+swim|swɪm|плавать|I swim every morning.|Я плаваю каждое утро.
+fly|flaɪ|летать|Birds can fly.|Птицы умеют летать.
+drive|draɪv|водить машину|Can you drive a car?|Ты умеешь водить машину?
+ride|raɪd|ездить верхом, ездить на велосипеде|I can ride a horse.|Я умею ездить на лошади.
+climb|klaɪm|подниматься, лазить|Bears can climb trees.|Медведи умеют лазить по деревьям.
+fall|fɔːl|падать|Be careful, don't fall.|Осторожно, не упади.
+stop|stɒp|останавливать, прекращать|Stop the car, please.|Остановите машину, пожалуйста.
+move|muːv|двигаться, переезжать|Don't move!|Не двигайся!
+carry|ˈkæri|нести, носить (в руках)|I can carry your bag.|Я могу понести вашу сумку.
+hold|həʊld|держать|Hold my hand.|Держи меня за руку.
+throw|θrəʊ|бросать|Throw me the ball.|Брось мне мяч.
+catch|kætʃ|ловить|Catch the ball!|Лови мяч!
+push|pʊʃ|толкать|Push the door.|Толкни дверь.
+pull|pʊl|тянуть|Pull the door, please.|Потяните дверь, пожалуйста.
+break|breɪk|ломать, разбивать; перерыв|Don't break my phone.|Не сломай мой телефон.
+cut|kʌt|резать|Cut the bread, please.|Порежь хлеб, пожалуйста.
+build|bɪld|строить|They build houses.|Они строят дома.
+draw|drɔː|рисовать|My children like to draw.|Мои дети любят рисовать.
+sing|sɪŋ|петь|You sing very well.|Ты очень хорошо поёшь.
+dance|dɑːns|танцевать; танец|I can't dance.|Я не умею танцевать.
+laugh|lɑːf|смеяться|We always laugh together.|Мы всегда смеёмся вместе.
+smile|smaɪl|улыбаться; улыбка|You have a nice smile.|У тебя приятная улыбка.
+cry|kraɪ|плакать|Please don't cry.|Пожалуйста, не плачь.
+believe|bɪˈliːv|верить|I believe you.|Я тебе верю.
+hope|həʊp|надеяться; надежда|I hope you are well.|Надеюсь, у тебя всё хорошо.
+feel|fiːl|чувствовать|I feel good today.|Я сегодня хорошо себя чувствую.
+enjoy|ɪnˈdʒɔɪ|наслаждаться, получать удовольствие|I enjoy my work.|Я получаю удовольствие от работы.
+hate|heɪt|ненавидеть|I hate cold weather.|Я ненавижу холодную погоду.
+decide|dɪˈsaɪd|решать (выбирать)|You must decide today.|Ты должен решить сегодня.
+agree|əˈɡriː|соглашаться|I agree with you.|Я с тобой согласен.
+explain|ɪkˈspleɪn|объяснять|Can you explain this word?|Можете объяснить это слово?
+follow|ˈfɒləʊ|следовать|Follow me, please.|Следуйте за мной, пожалуйста.
+win|wɪn|выигрывать, побеждать|We want to win this game.|Мы хотим выиграть эту игру.
+lose|luːz|терять, проигрывать|Don't lose your ticket.|Не потеряй билет.

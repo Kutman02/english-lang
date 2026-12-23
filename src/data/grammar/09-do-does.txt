@@ -1,0 +1,19 @@
+# Do и does: вопросы и отрицания
+> Do you work? She doesn't work.
+В Present Simple вопрос и «не» строятся с помощником: *do* или, для *he, she, it*, *does*.
+| I, you, we, they | Do you work? | I don't work.
+| he, she, it | Does she work? | She doesn't work.
+Окончание *-s* уже есть в слове *does*, поэтому у самого глагола его больше нет: *Does she work?*.
+Коротко отвечают помощником: *Yes, I do. No, she doesn't.*
+С глаголом *to be* помощник не нужен: *Are you ready?*
++ I don't like onions. | Я не люблю лук.
++ Does your brother speak English? | Твой брат говорит по-английски?
+---
+? ___ you speak English? | Do / Are / Does | Вы говорите по-английски? | *Speak* — обычный глагол, с *you* помощник *do*.
+? He ___ eat meat. | doesn't / don't / isn't | Он не ест мясо. | С *he* говорим *doesn't*.
+? Does she ___ here? | live / lives / living | Она здесь живёт? | *-s* уже в *does*, глагол остаётся обычным.
+? Do you like tea? Yes, I ___. | do / am / like | Ты любишь чай? Да. | Коротко отвечаем тем же помощником: *I do*.
+= I ___ know him. | don't / do not | Я его не знаю. | С *I* отрицание — *don't*.
+= ___ your father work here? | Does | Твой отец здесь работает? | *Your father* — это *he*, поэтому *does*.
+~ My sister doesn't like coffee. | Моя сестра не любит кофе. | После *doesn't* глагол без *-s*: *like*.
+~ Do you play the guitar? | Ты играешь на гитаре? | Помощник *do* стоит в начале вопроса.

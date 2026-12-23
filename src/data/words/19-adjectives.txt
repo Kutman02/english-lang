@@ -1,0 +1,41 @@
+# Какой? Описание вещей
+big|bɪɡ|большой|They live in a big city.|Они живут в большом городе.
+small|smɔːl|маленький|My room is small.|Моя комната маленькая.
+long|lɒŋ|длинный, долгий|It is a long film.|Это длинный фильм.
+short|ʃɔːt|короткий, невысокий|This is a short story.|Это короткий рассказ.
+tall|tɔːl|высокий (о людях, зданиях)|My brother is tall.|Мой брат высокий.
+high|haɪ|высокий (о горах, ценах)|This mountain is very high.|Эта гора очень высокая.
+low|ləʊ|низкий|The price is low.|Цена низкая.
+wide|waɪd|широкий|The river is wide here.|Река здесь широкая.
+narrow|ˈnærəʊ|узкий|This street is too narrow.|Эта улица слишком узкая.
+thick|θɪk|толстый, густой|This is a thick book.|Это толстая книга.
+thin|θɪn|тонкий, худой|The ice is thin here.|Лёд здесь тонкий.
+heavy|ˈhevi|тяжёлый|The box is heavy.|Коробка тяжёлая.
+hot|hɒt|горячий, жаркий|The tea is hot.|Чай горячий.
+warm|wɔːm|тёплый|It is warm today.|Сегодня тепло.
+cool|kuːl|прохладный; классный|The evening is cool.|Вечер прохладный.
+new|njuː|новый|I have a new job.|У меня новая работа.
+modern|ˈmɒdn|современный|This is a modern building.|Это современное здание.
+good|ɡʊd|хороший|You are a good friend.|Ты хороший друг.
+bad|bæd|плохой|The weather is bad.|Погода плохая.
+better|ˈbetə|лучше|I feel better today.|Сегодня мне лучше.
+best|best|лучший|You are my best friend.|Ты мой лучший друг.
+beautiful|ˈbjuːtɪfl|красивый|What a beautiful day!|Какой прекрасный день!
+ugly|ˈʌɡli|уродливый, некрасивый|This building is ugly.|Это здание некрасивое.
+easy|ˈiːzi|лёгкий, простой|The test is easy.|Тест лёгкий.
+difficult|ˈdɪfɪkəlt|трудный, сложный|This question is difficult.|Этот вопрос трудный.
+important|ɪmˈpɔːtnt|важный|Sleep is important.|Сон важен.
+interesting|ˈɪntrəstɪŋ|интересный|He has an interesting job.|У него интересная работа.
+boring|ˈbɔːrɪŋ|скучный|This film is boring.|Этот фильм скучный.
+different|ˈdɪfrənt|другой, разный|We are very different.|Мы очень разные.
+same|seɪm|тот же самый, одинаковый|We work in the same office.|Мы работаем в одном офисе.
+full|fʊl|полный|The glass is full.|Стакан полный.
+empty|ˈempti|пустой|The box is empty.|Коробка пустая.
+hard|hɑːd|твёрдый, тяжёлый (труд)|This bed is too hard.|Эта кровать слишком твёрдая.
+soft|sɒft|мягкий|The pillow is soft.|Подушка мягкая.
+dry|draɪ|сухой|My clothes are dry.|Моя одежда сухая.
+wet|wet|мокрый|My hair is wet.|У меня мокрые волосы.
+dirty|ˈdɜːti|грязный|Your hands are dirty.|У тебя грязные руки.
+loud|laʊd|громкий|The music is too loud.|Музыка слишком громкая.
+quiet|ˈkwaɪət|тихий|This is a quiet place.|Это тихое место.
+dangerous|ˈdeɪndʒərəs|опасный|This road is dangerous.|Эта дорога опасная.

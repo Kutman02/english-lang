@@ -1,0 +1,19 @@
+# To be: вопросы и отрицания
+> Are you ready? I am not ready.
+Чтобы сказать «не», добавьте *not* после глагола. Коротко: *isn't*, *aren't*. Для *I am not* говорят *I'm not*.
+| I | am not | I am not tired.
+| he, she, it | is not (isn't) | He isn't here.
+| you, we, they | are not (aren't) | We aren't ready.
+Чтобы задать вопрос, поменяйте местами глагол и того, о ком спрашиваете: *You are ready.* — *Are you ready?*
+Коротко отвечают так: *Yes, I am.* или *No, I'm not.*
++ Is she your sister? | Она твоя сестра?
++ They are not at work. | Они не на работе.
+---
+? ___ you hungry? | Are / Is / Am | Ты голоден? | С *you* ставим *are*, и в вопросе глагол идёт первым.
+? He ___ at home. | isn't / aren't / not | Его нет дома. | С *he* ставим *isn't*. Одного *not* без глагола мало.
+? ___ your room big? | Is / Are / Am | Твоя комната большая? | *Your room* — это *it*, поэтому *is*.
+? Are you tired? Yes, ___. | I am / I'm / you are | Ты устал? Да. | В коротком ответе «да» глагол не сокращают: *Yes, I am.*
+= They ___ late. (не опаздывают) | aren't / are not / 're not | Они не опаздывают. | *They* + *are not*, коротко *aren't*.
+= ___ it cold outside? | Is | На улице холодно? | О погоде говорим *it*: *Is it cold?*
+~ Is this your bag? | Это твоя сумка? | В вопросе *is* стоит в начале.
+~ I am not a teacher. | Я не учитель. | *Not* стоит сразу после *am*.

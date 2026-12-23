@@ -1,0 +1,41 @@
+# Вещи в доме
+fridge|frɪdʒ|холодильник|There is no food in the fridge.|В холодильнике нет еды.
+cooker|ˈkʊkə|плита|The soup is on the cooker.|Суп на плите.
+oven|ˈʌvn|духовка|The cake is in the oven.|Торт в духовке.
+microwave|ˈmaɪkrəweɪv|микроволновка|Put your lunch in the microwave.|Поставь обед в микроволновку.
+kettle|ˈketl|чайник|The kettle is hot.|Чайник горячий.
+pan|pæn|сковорода, кастрюля|I need a big pan.|Мне нужна большая сковорода.
+washing machine|ˈwɒʃɪŋ məʃiːn|стиральная машина|Our washing machine is old.|Наша стиральная машина старая.
+iron|ˈaɪən|утюг; железо|Be careful, the iron is hot.|Осторожно, утюг горячий.
+vacuum cleaner|ˈvækjuəm kliːnə|пылесос|The vacuum cleaner is very loud.|Пылесос очень громкий.
+sink|sɪŋk|раковина (умывальник)|The plates are in the sink.|Тарелки в раковине.
+bath|bɑːθ|ванна|I have a bath every evening.|Я принимаю ванну каждый вечер.
+shower|ˈʃaʊə|душ|I have a shower in the morning.|Я принимаю душ утром.
+tap|tæp|кран|Turn off the tap, please.|Закрой кран, пожалуйста.
+soap|səʊp|мыло|Wash your hands with soap.|Мой руки с мылом.
+shampoo|ʃæmˈpuː|шампунь|This shampoo is good for hair.|Этот шампунь хорош для волос.
+towel|ˈtaʊəl|полотенце|I need a dry towel.|Мне нужно сухое полотенце.
+toothbrush|ˈtuːθbrʌʃ|зубная щётка|My toothbrush is green.|Моя зубная щётка зелёная.
+toothpaste|ˈtuːθpeɪst|зубная паста|We need to buy toothpaste.|Нам нужно купить зубную пасту.
+comb|kəʊm|расчёска|Where is my comb?|Где моя расчёска?
+toilet paper|ˈtɔɪlət peɪpə|туалетная бумага|There is no toilet paper.|Нет туалетной бумаги.
+pillow|ˈpɪləʊ|подушка|I sleep without a pillow.|Я сплю без подушки.
+blanket|ˈblæŋkɪt|одеяло|This blanket is warm.|Это одеяло тёплое.
+sheet|ʃiːt|простыня; лист бумаги|I need a clean sheet.|Мне нужна чистая простыня.
+clock|klɒk|часы (настенные)|The clock is on the wall.|Часы на стене.
+alarm clock|əˈlɑːm klɒk|будильник|My alarm clock is too loud.|Мой будильник слишком громкий.
+candle|ˈkændl|свеча|There is a candle on the cake.|На торте свеча.
+box|bɒks|коробка|What is in this box?|Что в этой коробке?
+bag|bæɡ|сумка, пакет|My bag is heavy.|Моя сумка тяжёлая.
+basket|ˈbɑːskɪt|корзина|The apples are in the basket.|Яблоки в корзине.
+bin|bɪn|мусорное ведро|Put it in the bin.|Выбрось это в мусорное ведро.
+rubbish|ˈrʌbɪʃ|мусор|Take out the rubbish, please.|Вынеси мусор, пожалуйста.
+scissors|ˈsɪzəz|ножницы|Where are the scissors?|Где ножницы?
+needle|ˈniːdl|игла, иголка|I need a needle and a button.|Мне нужны иголка и пуговица.
+hammer|ˈhæmə|молоток|Give me the hammer.|Дай мне молоток.
+tool|tuːl|инструмент|A knife is a useful tool.|Нож — полезный инструмент.
+umbrella|ʌmˈbrelə|зонт|Take an umbrella, it is raining.|Возьми зонт, идёт дождь.
+battery|ˈbætri|батарейка, аккумулятор|My battery is low.|У меня садится батарея.
+heating|ˈhiːtɪŋ|отопление|The heating doesn't work.|Отопление не работает.
+electricity|ɪˌlekˈtrɪsəti|электричество|There is no electricity today.|Сегодня нет электричества.
+dust|dʌst|пыль|There is dust on the shelf.|На полке пыль.

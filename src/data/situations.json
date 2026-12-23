@@ -1,0 +1,1078 @@
+[
+  {
+    "id": "greeting",
+    "title": "Приветствие",
+    "phrases": [
+      {
+        "en": "Hello",
+        "ru": "Здравствуйте",
+        "answers": [
+          {
+            "en": "Hello",
+            "ru": "Здравствуйте"
+          },
+          {
+            "en": "Hi",
+            "ru": "Привет"
+          }
+        ]
+      },
+      {
+        "en": "Good morning",
+        "ru": "Доброе утро",
+        "answers": [
+          {
+            "en": "Good morning",
+            "ru": "Доброе утро"
+          },
+          {
+            "en": "Welcome",
+            "ru": "Добро пожаловать"
+          }
+        ]
+      },
+      {
+        "en": "Good evening",
+        "ru": "Добрый вечер",
+        "answers": [
+          {
+            "en": "Good evening",
+            "ru": "Добрый вечер"
+          },
+          {
+            "en": "Welcome to our restaurant",
+            "ru": "Добро пожаловать в наш ресторан"
+          }
+        ]
+      },
+      {
+        "en": "How are you?",
+        "ru": "Как дела?",
+        "answers": [
+          {
+            "en": "I am fine, thank you",
+            "ru": "У меня все хорошо, спасибо"
+          },
+          {
+            "en": "Very well, thank you",
+            "ru": "Очень хорошо, спасибо"
+          }
+        ]
+      },
+      {
+        "en": "Hi, do you have a table for two?",
+        "ru": "Здравствуйте, у вас есть столик на двоих?",
+        "answers": [
+          {
+            "en": "Hi, yes, we have a table for two",
+            "ru": "Здравствуйте, да, у нас есть столик на двоих"
+          },
+          {
+            "en": "Good evening, please come this way",
+            "ru": "Добрый вечер, пожалуйста, проходите сюда"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "seating",
+    "title": "Посадка за стол",
+    "phrases": [
+      {
+        "en": "Table for two",
+        "ru": "Столик на двоих",
+        "answers": [
+          {
+            "en": "This way please",
+            "ru": "Сюда, пожалуйста"
+          },
+          {
+            "en": "Follow me",
+            "ru": "Следуйте за мной"
+          }
+        ]
+      },
+      {
+        "en": "Table for four",
+        "ru": "Столик на четверых",
+        "answers": [
+          {
+            "en": "Yes, I have a table for four",
+            "ru": "Да, у нас есть стол на четверых"
+          },
+          {
+            "en": "Please come this way",
+            "ru": "Пожалуйста, проходите сюда"
+          }
+        ]
+      },
+      {
+        "en": "Can we sit outside?",
+        "ru": "Можно сесть снаружи?",
+        "answers": [
+          {
+            "en": "Yes, of course",
+            "ru": "Да, конечно"
+          },
+          {
+            "en": "I will prepare an outside table",
+            "ru": "Я подготовлю столик снаружи"
+          }
+        ]
+      },
+      {
+        "en": "Is there a free table near the window?",
+        "ru": "Есть свободный столик у окна?",
+        "answers": [
+          {
+            "en": "Yes, one moment please",
+            "ru": "Да, одну минуту, пожалуйста"
+          },
+          {
+            "en": "I will check and show you",
+            "ru": "Я проверю и покажу вам"
+          }
+        ]
+      },
+      {
+        "en": "Baby chair please",
+        "ru": "Детский стульчик, пожалуйста",
+        "answers": [
+          {
+            "en": "Sure, I will bring a baby chair",
+            "ru": "Конечно, принесу детский стульчик"
+          },
+          {
+            "en": "One moment please",
+            "ru": "Одну минуту, пожалуйста"
+          }
+        ]
+      },
+      {
+        "en": "We need a quiet table",
+        "ru": "Нам нужен тихий столик",
+        "answers": [
+          {
+            "en": "Of course, I will find a quiet table",
+            "ru": "Конечно, я найду тихий столик"
+          },
+          {
+            "en": "Please follow me",
+            "ru": "Пожалуйста, следуйте за мной"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "drink",
+    "title": "Напитки",
+    "phrases": [
+      {
+        "en": "Could I have a beer, please?",
+        "ru": "Можно пиво, пожалуйста?",
+        "answers": [
+          {
+            "en": "Of course, one beer coming right up",
+            "ru": "Конечно, одно пиво сейчас будет"
+          },
+          {
+            "en": "Sure, I will bring it in a minute",
+            "ru": "Хорошо, принесу через минуту"
+          }
+        ]
+      },
+      {
+        "en": "Could we get two beers, please?",
+        "ru": "Можно нам два пива, пожалуйста?",
+        "answers": [
+          {
+            "en": "Sure, two beers coming up",
+            "ru": "Конечно, два пива сейчас будут"
+          },
+          {
+            "en": "Of course, I will bring them right away",
+            "ru": "Хорошо, сейчас принесу"
+          }
+        ]
+      },
+      {
+        "en": "Could I have a glass of red wine?",
+        "ru": "Можно бокал красного вина?",
+        "answers": [
+          {
+            "en": "Of course, one glass of red wine",
+            "ru": "Конечно, один бокал красного вина"
+          },
+          {
+            "en": "Sure, would you like dry or sweet?",
+            "ru": "Хорошо, сухое или сладкое?"
+          }
+        ]
+      },
+      {
+        "en": "Could I have a glass of white wine?",
+        "ru": "Можно бокал белого вина?",
+        "answers": [
+          {
+            "en": "Of course, one glass of white wine",
+            "ru": "Конечно, один бокал белого вина"
+          },
+          {
+            "en": "Sure, dry or sweet?",
+            "ru": "Хорошо, сухое или сладкое?"
+          }
+        ]
+      },
+      {
+        "en": "Could I have sparkling water?",
+        "ru": "Можно газированную воду?",
+        "answers": [
+          {
+            "en": "Sure, sparkling water",
+            "ru": "Конечно, газированная вода"
+          },
+          {
+            "en": "Of course, I will bring it right away",
+            "ru": "Хорошо, сейчас принесу"
+          }
+        ]
+      },
+      {
+        "en": "Could I have still water?",
+        "ru": "Можно воду без газа?",
+        "answers": [
+          {
+            "en": "Sure, still water",
+            "ru": "Конечно, вода без газа"
+          },
+          {
+            "en": "Of course, I will bring it right away",
+            "ru": "Хорошо, сейчас принесу"
+          }
+        ]
+      },
+      {
+        "en": "No ice, please.",
+        "ru": "Без льда, пожалуйста.",
+        "answers": [
+          {
+            "en": "No ice, understood",
+            "ru": "Без льда, понял"
+          },
+          {
+            "en": "Sure, I will make it without ice",
+            "ru": "Хорошо, приготовлю без льда"
+          }
+        ]
+      },
+      {
+        "en": "Could I have orange juice?",
+        "ru": "Можно апельсиновый сок?",
+        "answers": [
+          {
+            "en": "Sure, one orange juice",
+            "ru": "Конечно, один апельсиновый сок"
+          },
+          {
+            "en": "Of course, fresh orange juice",
+            "ru": "Хорошо, свежий апельсиновый сок"
+          }
+        ]
+      },
+      {
+        "en": "Could I get black tea?",
+        "ru": "Можно чёрный чай?",
+        "answers": [
+          {
+            "en": "Of course, one black tea",
+            "ru": "Конечно, один чёрный чай"
+          },
+          {
+            "en": "Sure, I will bring it hot",
+            "ru": "Хорошо, подам горячим"
+          }
+        ]
+      },
+      {
+        "en": "Could I have coffee with milk?",
+        "ru": "Можно кофе с молоком?",
+        "answers": [
+          {
+            "en": "Sure, one coffee with milk",
+            "ru": "Конечно, один кофе с молоком"
+          },
+          {
+            "en": "Of course, I will bring it now",
+            "ru": "Хорошо, сейчас принесу"
+          }
+        ]
+      },
+      {
+        "en": "Could I have one more coffee?",
+        "ru": "Можно еще один кофе?",
+        "answers": [
+          {
+            "en": "Of course, one more coffee",
+            "ru": "Конечно, еще один кофе"
+          },
+          {
+            "en": "Sure, it will be ready in a moment",
+            "ru": "Хорошо, будет готов через минуту"
+          }
+        ]
+      },
+      {
+        "en": "Could I have an Americano, please?",
+        "ru": "Можно американо, пожалуйста?",
+        "answers": [
+          {
+            "en": "Sure, one Americano",
+            "ru": "Конечно, один американо"
+          },
+          {
+            "en": "Of course, would you like milk with it?",
+            "ru": "Хорошо, добавить молоко?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "title": "Еда",
+    "phrases": [
+      {
+        "en": "What soup do you have?",
+        "ru": "Какой суп у вас есть?",
+        "answers": [
+          {
+            "en": "Today we have lentil soup",
+            "ru": "Сегодня есть чечевичный суп"
+          },
+          {
+            "en": "We have tomato soup too",
+            "ru": "Также есть томатный суп"
+          }
+        ]
+      },
+      {
+        "en": "Is this spicy?",
+        "ru": "Это острое?",
+        "answers": [
+          {
+            "en": "No, it is mild",
+            "ru": "Нет, это не острое"
+          },
+          {
+            "en": "A little spicy",
+            "ru": "Немного острое"
+          }
+        ]
+      },
+      {
+        "en": "No pork please",
+        "ru": "Без свинины, пожалуйста",
+        "answers": [
+          {
+            "en": "Of course, no pork",
+            "ru": "Конечно, без свинины"
+          },
+          {
+            "en": "I will bring chicken or fish",
+            "ru": "Я принесу курицу или рыбу"
+          }
+        ]
+      },
+      {
+        "en": "Chicken or beef?",
+        "ru": "Курица или говядина?",
+        "answers": [
+          {
+            "en": "Chicken please",
+            "ru": "Курица, пожалуйста"
+          },
+          {
+            "en": "Beef please",
+            "ru": "Говядина, пожалуйста"
+          }
+        ]
+      },
+      {
+        "en": "Is there fish today?",
+        "ru": "Сегодня есть рыба?",
+        "answers": [
+          {
+            "en": "Yes, grilled fish is available",
+            "ru": "Да, есть рыба на гриле"
+          },
+          {
+            "en": "Yes, baked fish is available",
+            "ru": "Да, есть запеченная рыба"
+          }
+        ]
+      },
+      {
+        "en": "Can I get salad?",
+        "ru": "Можно салат?",
+        "answers": [
+          {
+            "en": "Yes, I will bring salad",
+            "ru": "Да, я принесу салат"
+          },
+          {
+            "en": "Sure, one salad",
+            "ru": "Конечно, один салат"
+          }
+        ]
+      },
+      {
+        "en": "No gluten please",
+        "ru": "Без глютена, пожалуйста",
+        "answers": [
+          {
+            "en": "Understood, I will suggest gluten-free options",
+            "ru": "Понял, предложу варианты без глютена"
+          },
+          {
+            "en": "I will check with the kitchen",
+            "ru": "Я уточню на кухне"
+          }
+        ]
+      },
+      {
+        "en": "More bread please",
+        "ru": "Еще хлеба, пожалуйста",
+        "answers": [
+          {
+            "en": "Sure, fresh bread coming",
+            "ru": "Конечно, свежий хлеб сейчас"
+          },
+          {
+            "en": "I will bring more bread",
+            "ru": "Я принесу еще хлеб"
+          }
+        ]
+      },
+      {
+        "en": "Can I see the dessert menu, please?",
+        "ru": "Можно посмотреть меню десертов, пожалуйста?",
+        "answers": [
+          {
+            "en": "Sure, here is the dessert menu",
+            "ru": "Конечно, вот меню десертов"
+          },
+          {
+            "en": "Of course, I will bring it right now",
+            "ru": "Конечно, сейчас принесу"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "service",
+    "title": "Обслуживание и счёт",
+    "phrases": [
+      {
+        "en": "Could we have the menu, please?",
+        "ru": "Можно нам меню, пожалуйста?",
+        "answers": [
+          {
+            "en": "Of course, here is the menu",
+            "ru": "Конечно, вот меню"
+          },
+          {
+            "en": "Sure, I will bring it right away",
+            "ru": "Хорошо, сейчас принесу"
+          }
+        ]
+      },
+      {
+        "en": "Could we order now?",
+        "ru": "Можем заказать сейчас?",
+        "answers": [
+          {
+            "en": "Yes, I am ready to take your order",
+            "ru": "Да, я готов принять заказ"
+          },
+          {
+            "en": "Of course, please go ahead",
+            "ru": "Конечно, пожалуйста, начинайте"
+          }
+        ]
+      },
+      {
+        "en": "Can I have a fork?",
+        "ru": "Можно вилку?",
+        "answers": [
+          {
+            "en": "Sure, I will bring you a fork",
+            "ru": "Конечно, принесу вам вилку"
+          },
+          {
+            "en": "One moment please",
+            "ru": "Одну минуту, пожалуйста"
+          }
+        ]
+      },
+      {
+        "en": "Can I have a napkin?",
+        "ru": "Можно салфетку?",
+        "answers": [
+          {
+            "en": "Yes, here you are",
+            "ru": "Да, пожалуйста"
+          },
+          {
+            "en": "I will bring more napkins right away",
+            "ru": "Сейчас принесу еще салфеток"
+          }
+        ]
+      },
+      {
+        "en": "Could we have more water, please?",
+        "ru": "Можно нам еще воды, пожалуйста?",
+        "answers": [
+          {
+            "en": "Of course, I will bring more water",
+            "ru": "Конечно, я принесу еще воды"
+          },
+          {
+            "en": "Sure, one moment please",
+            "ru": "Хорошо, одну минуту, пожалуйста"
+          }
+        ]
+      },
+      {
+        "en": "Could you send a waiter, please?",
+        "ru": "Не могли бы вы позвать официанта, пожалуйста?",
+        "answers": [
+          {
+            "en": "Certainly, I will call a waiter right now",
+            "ru": "Конечно, сейчас позову официанта"
+          },
+          {
+            "en": "Of course, someone will come in a moment",
+            "ru": "Хорошо, кто-то подойдет через минуту"
+          }
+        ]
+      },
+      {
+        "en": "Could you clean the table?",
+        "ru": "Можете убрать стол?",
+        "answers": [
+          {
+            "en": "Of course, I will clean it right now",
+            "ru": "Конечно, сейчас уберу"
+          },
+          {
+            "en": "Sure, one moment",
+            "ru": "Хорошо, одну минуту"
+          }
+        ]
+      },
+      {
+        "en": "Please clear the plates",
+        "ru": "Пожалуйста, уберите тарелки",
+        "answers": [
+          {
+            "en": "Sure, I will clear them right away",
+            "ru": "Конечно, сейчас уберу"
+          },
+          {
+            "en": "I will take the plates now",
+            "ru": "Сейчас заберу тарелки"
+          }
+        ]
+      },
+      {
+        "en": "We are in room 1205",
+        "ru": "Мы из номера 1205",
+        "answers": [
+          {
+            "en": "Thank you, I noted your room number",
+            "ru": "Спасибо, я записал ваш номер"
+          },
+          {
+            "en": "Room 1205, understood",
+            "ru": "Номер 1205, понял"
+          }
+        ]
+      },
+      {
+        "en": "Can you bring the bill?",
+        "ru": "Можете принести счет?",
+        "answers": [
+          {
+            "en": "Sure, I will bring the bill",
+            "ru": "Конечно, я принесу счет"
+          },
+          {
+            "en": "One moment please",
+            "ru": "Одну минуту, пожалуйста"
+          }
+        ]
+      },
+      {
+        "en": "Can we pay by card?",
+        "ru": "Можно оплатить картой?",
+        "answers": [
+          {
+            "en": "Yes, card payment is available",
+            "ru": "Да, можно оплатить картой"
+          },
+          {
+            "en": "Of course, I will bring the card machine",
+            "ru": "Конечно, я принесу терминал"
+          }
+        ]
+      },
+      {
+        "en": "Could we split the bill?",
+        "ru": "Можно разделить счет?",
+        "answers": [
+          {
+            "en": "Of course, I can split it",
+            "ru": "Конечно, я могу разделить счет"
+          },
+          {
+            "en": "Sure, how would you like to divide it?",
+            "ru": "Хорошо, как вам удобно разделить?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "direction",
+    "title": "Как пройти",
+    "phrases": [
+      {
+        "en": "Where is the toilet?",
+        "ru": "Где туалет?",
+        "answers": [
+          {
+            "en": "This way",
+            "ru": "Сюда"
+          },
+          {
+            "en": "It is over there",
+            "ru": "Вон там"
+          }
+        ]
+      },
+      {
+        "en": "Where is the pool bar?",
+        "ru": "Где бар у бассейна?",
+        "answers": [
+          {
+            "en": "Go straight and turn right",
+            "ru": "Идите прямо и поверните направо"
+          },
+          {
+            "en": "It is next to the pool",
+            "ru": "Он рядом с бассейном"
+          }
+        ]
+      },
+      {
+        "en": "Where is the kids area?",
+        "ru": "Где детская зона?",
+        "answers": [
+          {
+            "en": "It is on the left side",
+            "ru": "Она с левой стороны"
+          },
+          {
+            "en": "I can show you",
+            "ru": "Я могу показать вам"
+          }
+        ]
+      },
+      {
+        "en": "How can I get to the lobby?",
+        "ru": "Как пройти в лобби?",
+        "answers": [
+          {
+            "en": "Take the elevator to floor zero",
+            "ru": "Поднимитесь на лифте на нулевой этаж"
+          },
+          {
+            "en": "Go straight to the main hall",
+            "ru": "Идите прямо к главному холлу"
+          }
+        ]
+      },
+      {
+        "en": "Is the elevator this way?",
+        "ru": "Лифт в этой стороне?",
+        "answers": [
+          {
+            "en": "Yes, just ahead",
+            "ru": "Да, чуть впереди"
+          },
+          {
+            "en": "Yes, on your right",
+            "ru": "Да, справа от вас"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "problem",
+    "title": "Проблемы и жалобы",
+    "phrases": [
+      {
+        "en": "This dish is cold.",
+        "ru": "Это блюдо холодное.",
+        "answers": [
+          {
+            "en": "I am sorry, I will replace it right away",
+            "ru": "Извините, я сразу заменю"
+          },
+          {
+            "en": "Sorry about that, I will bring a hot one",
+            "ru": "Прошу прощения, принесу горячее"
+          }
+        ]
+      },
+      {
+        "en": "This is too salty",
+        "ru": "Это слишком соленое",
+        "answers": [
+          {
+            "en": "I am sorry, I will replace it",
+            "ru": "Мне очень жаль, я заменю"
+          },
+          {
+            "en": "I will ask the kitchen to remake it",
+            "ru": "Я попрошу кухню переделать блюдо"
+          }
+        ]
+      },
+      {
+        "en": "This is the wrong order",
+        "ru": "Это неправильный заказ",
+        "answers": [
+          {
+            "en": "Sorry for the mistake",
+            "ru": "Извините за ошибку"
+          },
+          {
+            "en": "I will bring the correct order",
+            "ru": "Я принесу правильный заказ"
+          }
+        ]
+      },
+      {
+        "en": "We waited too long",
+        "ru": "Мы слишком долго ждали",
+        "answers": [
+          {
+            "en": "I am very sorry for the delay",
+            "ru": "Мне очень жаль за задержку"
+          },
+          {
+            "en": "I will check your order immediately",
+            "ru": "Я немедленно проверю ваш заказ"
+          }
+        ]
+      },
+      {
+        "en": "This plate is dirty",
+        "ru": "Эта тарелка грязная",
+        "answers": [
+          {
+            "en": "I apologize, I will change it now",
+            "ru": "Прошу прощения, сейчас заменю"
+          },
+          {
+            "en": "I will bring a clean plate",
+            "ru": "Я принесу чистую тарелку"
+          }
+        ]
+      },
+      {
+        "en": "Is there no beer left?",
+        "ru": "Пиво закончилось?",
+        "answers": [
+          {
+            "en": "I am sorry, we are out of beer right now",
+            "ru": "Извините, сейчас пива нет"
+          },
+          {
+            "en": "Sorry, we can offer wine instead",
+            "ru": "Извините, можем предложить вино"
+          }
+        ]
+      },
+      {
+        "en": "This glass is broken",
+        "ru": "Этот стакан разбит",
+        "answers": [
+          {
+            "en": "I am sorry, I will replace it immediately",
+            "ru": "Извините, я сразу заменю"
+          },
+          {
+            "en": "Please be careful, I will clean it now",
+            "ru": "Пожалуйста, осторожно, я сейчас уберу"
+          }
+        ]
+      },
+      {
+        "en": "There is no spoon here.",
+        "ru": "Здесь нет ложки.",
+        "answers": [
+          {
+            "en": "I am sorry, I will bring one right away",
+            "ru": "Извините, сейчас принесу"
+          },
+          {
+            "en": "Of course, one moment please",
+            "ru": "Конечно, одну минуту, пожалуйста"
+          }
+        ]
+      },
+      {
+        "en": "The air conditioner is too cold",
+        "ru": "Кондиционер слишком холодный",
+        "answers": [
+          {
+            "en": "I will inform technical service",
+            "ru": "Я сообщу технической службе"
+          },
+          {
+            "en": "I can move you to another table",
+            "ru": "Я могу пересадить вас за другой стол"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "understanding",
+    "title": "Если не поняли",
+    "phrases": [
+      {
+        "en": "I don't understand",
+        "ru": "Я не понимаю",
+        "answers": [
+          {
+            "en": "No problem, I can explain",
+            "ru": "Без проблем, я могу объяснить"
+          },
+          {
+            "en": "I will speak slowly",
+            "ru": "Я буду говорить медленно"
+          }
+        ]
+      },
+      {
+        "en": "Could you speak more slowly, please?",
+        "ru": "Не могли бы вы говорить чуть медленнее, пожалуйста?",
+        "answers": [
+          {
+            "en": "Sure, I will speak more slowly",
+            "ru": "Конечно, я буду говорить медленнее"
+          },
+          {
+            "en": "Of course",
+            "ru": "Разумеется"
+          }
+        ]
+      },
+      {
+        "en": "Could you say that again, please?",
+        "ru": "Можете повторить это еще раз, пожалуйста?",
+        "answers": [
+          {
+            "en": "Yes, of course",
+            "ru": "Да, конечно"
+          },
+          {
+            "en": "I will repeat it",
+            "ru": "Я повторю"
+          }
+        ]
+      },
+      {
+        "en": "Do you speak Russian?",
+        "ru": "Вы говорите по-русски?",
+        "answers": [
+          {
+            "en": "Yes, a little",
+            "ru": "Да, немного"
+          },
+          {
+            "en": "Yes, I can help in Russian",
+            "ru": "Да, я могу помочь на русском"
+          }
+        ]
+      },
+      {
+        "en": "Do you speak English?",
+        "ru": "Вы говорите по-английски?",
+        "answers": [
+          {
+            "en": "Yes, I speak English",
+            "ru": "Да, я говорю по-английски"
+          },
+          {
+            "en": "Yes, of course",
+            "ru": "Да, конечно"
+          }
+        ]
+      },
+      {
+        "en": "What does this mean?",
+        "ru": "Что это значит?",
+        "answers": [
+          {
+            "en": "It means today's special dish",
+            "ru": "Это означает фирменное блюдо дня"
+          },
+          {
+            "en": "I can explain in simple words",
+            "ru": "Я могу объяснить простыми словами"
+          }
+        ]
+      },
+      {
+        "en": "Could you write it down, please?",
+        "ru": "Не могли бы вы это записать, пожалуйста?",
+        "answers": [
+          {
+            "en": "Sure, I will write it down",
+            "ru": "Конечно, я это запишу"
+          },
+          {
+            "en": "One moment, I will note it",
+            "ru": "Одну минуту, сейчас запишу"
+          }
+        ]
+      },
+      {
+        "en": "Could you explain it in simple words?",
+        "ru": "Не могли бы вы объяснить это простыми словами?",
+        "answers": [
+          {
+            "en": "Of course, I will explain it simply",
+            "ru": "Конечно, объясню это просто"
+          },
+          {
+            "en": "Sure, I can give you an easy example",
+            "ru": "Хорошо, могу привести простой пример"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "closing",
+    "title": "Прощание",
+    "phrases": [
+      {
+        "en": "Thank you",
+        "ru": "Спасибо",
+        "answers": [
+          {
+            "en": "You're welcome",
+            "ru": "Пожалуйста"
+          },
+          {
+            "en": "No problem",
+            "ru": "Без проблем"
+          }
+        ]
+      },
+      {
+        "en": "Thank you very much",
+        "ru": "Большое спасибо",
+        "answers": [
+          {
+            "en": "My pleasure",
+            "ru": "С удовольствием"
+          },
+          {
+            "en": "You are very welcome",
+            "ru": "Всегда рады вам"
+          }
+        ]
+      },
+      {
+        "en": "Everything was great",
+        "ru": "Все было отлично",
+        "answers": [
+          {
+            "en": "Thank you, we are happy to hear that",
+            "ru": "Спасибо, нам приятно это слышать"
+          },
+          {
+            "en": "Glad you enjoyed it",
+            "ru": "Рад, что вам понравилось"
+          }
+        ]
+      },
+      {
+        "en": "We are finished",
+        "ru": "Мы закончили",
+        "answers": [
+          {
+            "en": "I will clear the table",
+            "ru": "Я уберу со стола"
+          },
+          {
+            "en": "Thank you",
+            "ru": "Спасибо"
+          }
+        ]
+      },
+      {
+        "en": "Good night",
+        "ru": "Спокойной ночи",
+        "answers": [
+          {
+            "en": "Good night",
+            "ru": "Спокойной ночи"
+          },
+          {
+            "en": "Have a nice evening",
+            "ru": "Хорошего вечера"
+          }
+        ]
+      },
+      {
+        "en": "See you tomorrow",
+        "ru": "Увидимся завтра",
+        "answers": [
+          {
+            "en": "See you tomorrow",
+            "ru": "Увидимся завтра"
+          },
+          {
+            "en": "We will be happy to serve you",
+            "ru": "Будем рады вас обслужить"
+          }
+        ]
+      },
+      {
+        "en": "Have a nice day",
+        "ru": "Хорошего дня",
+        "answers": [
+          {
+            "en": "You too",
+            "ru": "И вам тоже"
+          },
+          {
+            "en": "Have a great day",
+            "ru": "Хорошего дня"
+          }
+        ]
+      }
+    ]
+  }
+]

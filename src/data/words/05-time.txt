@@ -1,0 +1,41 @@
+# Время и календарь
+Monday|ˈmʌndeɪ|понедельник|I start work on Monday.|Я начинаю работать в понедельник.
+Tuesday|ˈtjuːzdeɪ|вторник|We have English on Tuesday.|У нас английский во вторник.
+Wednesday|ˈwenzdeɪ|среда|See you on Wednesday.|Увидимся в среду.
+Thursday|ˈθɜːzdeɪ|четверг|The museum is closed on Thursday.|Музей закрыт в четверг.
+Friday|ˈfraɪdeɪ|пятница|Friday is my favourite day.|Пятница — мой любимый день.
+Saturday|ˈsætədeɪ|суббота|We go shopping on Saturday.|Мы ходим за покупками в субботу.
+Sunday|ˈsʌndeɪ|воскресенье|I rest on Sunday.|Я отдыхаю в воскресенье.
+January|ˈdʒænjuəri|январь|January is a cold month.|Январь — холодный месяц.
+February|ˈfebruəri|февраль|February is a short month.|Февраль — короткий месяц.
+March|mɑːtʃ|март|My birthday is in March.|Мой день рождения в марте.
+April|ˈeɪprəl|апрель|It often rains in April.|В апреле часто идут дожди.
+May|meɪ|май|The garden is beautiful in May.|В мае сад прекрасен.
+June|dʒuːn|июнь|School finishes in June.|Школа заканчивается в июне.
+July|dʒuˈlaɪ|июль|July is very hot here.|Июль здесь очень жаркий.
+August|ˈɔːɡəst|август|We go to the sea in August.|Мы едем на море в августе.
+September|sepˈtembə|сентябрь|Lessons start in September.|Уроки начинаются в сентябре.
+October|ɒkˈtəʊbə|октябрь|The trees are yellow in October.|В октябре деревья жёлтые.
+November|nəʊˈvembə|ноябрь|November is a grey month.|Ноябрь — серый месяц.
+December|dɪˈsembə|декабрь|It snows in December.|В декабре идёт снег.
+spring|sprɪŋ|весна|Flowers open in spring.|Цветы распускаются весной.
+summer|ˈsʌmə|лето|I love summer.|Я люблю лето.
+autumn|ˈɔːtəm|осень|It is cool in autumn.|Осенью прохладно.
+winter|ˈwɪntə|зима|Winter is cold here.|Зима здесь холодная.
+day|deɪ|день|Today is a good day.|Сегодня хороший день.
+week|wiːk|неделя|I work five days a week.|Я работаю пять дней в неделю.
+month|mʌnθ|месяц|He pays every month.|Он платит каждый месяц.
+year|jɪə|год|This year is important for me.|Этот год важен для меня.
+morning|ˈmɔːnɪŋ|утро|I drink coffee in the morning.|Я пью кофе утром.
+afternoon|ˌɑːftəˈnuːn|день (после обеда)|I am free in the afternoon.|Я свободен днём.
+evening|ˈiːvnɪŋ|вечер|We watch TV in the evening.|Вечером мы смотрим телевизор.
+night|naɪt|ночь|It is dark at night.|Ночью темно.
+hour|ˈaʊə|час|Wait for me for an hour.|Подожди меня час.
+minute|ˈmɪnɪt|минута|One minute, please.|Одну минуту, пожалуйста.
+time|taɪm|время|What time is it?|Который час?
+today|təˈdeɪ|сегодня|I am very busy today.|Я сегодня очень занят.
+tomorrow|təˈmɒrəʊ|завтра|I will call you tomorrow.|Я позвоню тебе завтра.
+yesterday|ˈjestədeɪ|вчера|I was at home yesterday.|Вчера я был дома.
+weekend|ˌwiːkˈend|выходные|Have a nice weekend!|Хороших выходных!
+now|naʊ|сейчас|I am at work now.|Я сейчас на работе.
+date|deɪt|дата, число|What is the date today?|Какое сегодня число?

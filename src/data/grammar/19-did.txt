@@ -1,0 +1,20 @@
+# Did: вопросы и отрицания в прошлом
+> Did you see it? I didn't see it.
+В прошлом помощник один для всех: *did*. Он уже показывает прошлое, поэтому глагол возвращается в обычную форму.
+| утверждение | I saw him. | Я его видел.
+| отрицание | I didn't see him. | Я его не видел.
+| вопрос | Did you see him? | Ты его видел?
+Вопросительное слово ставим перед *did*: *Where did you go?*
+Коротко отвечаем: *Yes, I did. No, I didn't.*
+С *was* и *were* помощник *did* не нужен: *Were you there?*
++ What did you eat? | Что ты ел?
++ She didn't come to the party. | Она не пришла на вечеринку.
+---
+? ___ you call me yesterday? | Did / Do / Were | Ты мне вчера звонил? | Прошлое и обычный глагол: *did*.
+? I ___ his name. | didn't know / didn't knew / don't knew | Я не знал его имени. | После *didn't* глагол в обычной форме.
+? Where did you ___? | go / went / going | Куда ты ходил? | *Did* уже в прошлом, поэтому *go*.
+? ___ they at work yesterday? | Were / Did / Was | Они были вчера на работе? | Здесь нет другого глагола, нужен *to be*: *were*.
+= We ___ buy bread. (не купили) | didn't / did not | Мы не купили хлеб. | Отрицание в прошлом — *didn't*.
+= Did she ___ (have) lunch? | have | Она пообедала? | После *did* обычная форма: *have*.
+~ When did the film start? | Когда начался фильм? | *When*, *did*, что, обычный глагол.
+~ He didn't come home last night. | Вчера вечером он не пришёл домой. | *Didn't* + *come*, без изменения.

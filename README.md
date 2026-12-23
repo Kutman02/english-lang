@@ -1,93 +1,50 @@
-# React + TypeScript + Vite
+# English Lang from KutSoft
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Веб-приложение для самостоятельного изучения первых 1000 английских слов (уровень Elementary).
+Работает целиком в браузере: сервера, регистрации и базы данных нет, прогресс хранится в `localStorage`.
 
-Currently, two official plugins are available:
+## Что внутри
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 25 тем по 40 слов: транскрипция, перевод, пример с переводом, озвучка голосом браузера.
+- Ежедневное занятие: новые слова и повторение по расписанию (через 1, 2, 4, 8, 16, 32 дня).
+- Грамматика: 22 коротких урока, в каждом правило и 8 упражнений с объяснением ошибок.
+- 7 игр по любой теме или по своим словам.
+- Фразы и диалоги для ресторана и отеля.
+- Копия прогресса в файл, установка как приложение, работа офлайн.
 
-## React Compiler
+## Команды
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev          # разработка
+npm run check        # проверка словаря и уроков
+npm run lint
+npm run build        # сборка в dist/
+npm run preview      # просмотр сборки
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Как изменить слова
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Темы лежат в `src/data/words/*.txt`, порядок задаёт номер в имени файла. Первая строка — название темы, дальше по слову на строку:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+слово|транскрипция|перевод|пример|перевод примера
 ```
 
-## PWA setup
+Пример должен содержать само слово в той же форме: из него делаются задания с пропуском.
+После правки запустите `npm run check`.
 
-- The app includes a Web App Manifest at `public/manifest.webmanifest`.
-- Service worker is implemented in `public/sw.js`.
-- Registration logic is in `src/pwa/registerServiceWorker.ts`.
-- iOS/Android install icons are in `public/pwa-192.png`, `public/pwa-512.png`, and `public/apple-touch-icon.png`.
+Английское слово служит ключом прогресса. Если его переименовать, прогресс по нему начнётся заново.
 
-### Update strategy
+## Как изменить грамматику
 
-- Each build gets a unique build id from Vite defines (`__APP_BUILD_ID__`).
-- Service worker is registered with `/sw.js?v=<build-id>` to force refresh on new deploys.
-- Old caches are automatically cleaned in the `activate` phase.
-- Waiting worker is promoted immediately (`SKIP_WAITING`) and client reloads once via `controllerchange`.
+Уроки лежат в `src/data/grammar/*.txt`. Первая строка — название (`#`), вторая — пример (`>`), затем правило, строка `---` и 8 упражнений.
+Английский внутри русского текста выделяется звёздочками: `*I am*`.
 
-### LocalStorage compatibility
-
-- Storage migration/sanitization runs on startup from `src/utils/storageMigration.ts`.
-- Corrupted or outdated persisted values are normalized to safe defaults.
-- `useLocalStorageState` removes invalid JSON and supports runtime validation.
+```
+| ячейка | ячейка | ячейка                              строка таблицы
++ I am ready. | Я готов.                                пример с переводом
+? I ___ here. | am / is / are | Я здесь. | Почему       выбор, верный вариант первый
+= She ___ (live) here. | lives | Она живёт здесь. | Почему   ввод, верных может быть несколько
+~ I am at home. | Я дома. | Почему                      собрать предложение
+```

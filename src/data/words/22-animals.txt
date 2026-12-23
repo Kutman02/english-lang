@@ -1,0 +1,41 @@
+# Животные
+animal|ˈænɪml|животное|What animal do you like?|Какое животное тебе нравится?
+pet|pet|домашний питомец|Do you have a pet?|У тебя есть питомец?
+dog|dɒɡ|собака|My dog is very clever.|Моя собака очень умная.
+cat|kæt|кошка|The cat drinks milk.|Кошка пьёт молоко.
+puppy|ˈpʌpi|щенок|The puppy is two months old.|Щенку два месяца.
+kitten|ˈkɪtn|котёнок|The kitten is asleep.|Котёнок спит.
+horse|hɔːs|лошадь|The horse runs fast.|Лошадь бежит быстро.
+cow|kaʊ|корова|The cow gives milk.|Корова даёт молоко.
+pig|pɪɡ|свинья|The pig is pink.|Свинья розовая.
+sheep|ʃiːp|овца|The farmer has a black sheep.|У фермера есть чёрная овца.
+goat|ɡəʊt|коза|The goat eats everything.|Коза ест всё.
+rabbit|ˈræbɪt|кролик|The rabbit has long ears.|У кролика длинные уши.
+mouse|maʊs|мышь|The cat sees a mouse.|Кошка видит мышь.
+rat|ræt|крыса|There is a rat in the kitchen!|На кухне крыса!
+hen|hen|курица (птица)|The hen has ten eggs.|У курицы десять яиц.
+duck|dʌk|утка|There is a duck on the lake.|На озере утка.
+goose|ɡuːs|гусь|The goose is white.|Гусь белый.
+bird|bɜːd|птица|The bird is in the tree.|Птица на дереве.
+parrot|ˈpærət|попугай|My parrot can talk.|Мой попугай умеет говорить.
+eagle|ˈiːɡl|орёл|The eagle flies very high.|Орёл летает очень высоко.
+lion|ˈlaɪən|лев|The lion is a strong animal.|Лев — сильное животное.
+tiger|ˈtaɪɡə|тигр|The tiger is orange and black.|Тигр оранжево-чёрный.
+bear|beə|медведь|The bear sleeps in winter.|Медведь спит зимой.
+wolf|wʊlf|волк|The wolf lives in the forest.|Волк живёт в лесу.
+fox|fɒks|лиса|The fox is red.|Лиса рыжая.
+elephant|ˈelɪfənt|слон|The elephant is very big.|Слон очень большой.
+monkey|ˈmʌŋki|обезьяна|The monkey eats a banana.|Обезьяна ест банан.
+giraffe|dʒəˈrɑːf|жираф|The giraffe is very tall.|Жираф очень высокий.
+zebra|ˈzebrə|зебра|A zebra is black and white.|Зебра чёрно-белая.
+camel|ˈkæml|верблюд|The camel lives in the desert.|Верблюд живёт в пустыне.
+snake|sneɪk|змея|This snake is dangerous.|Эта змея опасна.
+crocodile|ˈkrɒkədaɪl|крокодил|The crocodile is in the river.|Крокодил в реке.
+frog|frɒɡ|лягушка|The frog is small and green.|Лягушка маленькая и зелёная.
+turtle|ˈtɜːtl|черепаха|The turtle is very slow.|Черепаха очень медленная.
+shark|ʃɑːk|акула|I am afraid of the shark.|Я боюсь этой акулы.
+dolphin|ˈdɒlfɪn|дельфин|The dolphin is a clever animal.|Дельфин — умное животное.
+whale|weɪl|кит|The whale lives in the ocean.|Кит живёт в океане.
+spider|ˈspaɪdə|паук|There is a spider on the wall.|На стене паук.
+bee|biː|пчела|The bee is on the flower.|Пчела на цветке.
+butterfly|ˈbʌtəflaɪ|бабочка|This butterfly is blue.|Эта бабочка голубая.

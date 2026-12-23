@@ -1,0 +1,41 @@
+# Учёба
+school|skuːl|школа|My son goes to school.|Мой сын ходит в школу.
+university|ˌjuːnɪˈvɜːsəti|университет|She studies at university.|Она учится в университете.
+college|ˈkɒlɪdʒ|колледж|My sister is at college.|Моя сестра учится в колледже.
+class|klɑːs|класс, занятие|There are ten girls in my class.|В моём классе десять девочек.
+classroom|ˈklɑːsruːm|классная комната|Our classroom is on the left.|Наш класс слева.
+lesson|ˈlesn|урок|The lesson is over.|Урок окончен.
+course|kɔːs|курс|This is an English course.|Это курс английского.
+student|ˈstjuːdnt|студент|He is a good student.|Он хороший студент.
+pupil|ˈpjuːpl|ученик|Every pupil has a book.|У каждого ученика есть книга.
+teacher|ˈtiːtʃə|учитель|Our teacher is very patient.|Наш учитель очень терпеливый.
+book|bʊk|книга|I read one book a month.|Я читаю одну книгу в месяц.
+textbook|ˈtekstbʊk|учебник|Open your textbook at page ten.|Откройте учебник на странице десять.
+notebook|ˈnəʊtbʊk|тетрадь, блокнот|Write new words in your notebook.|Запишите новые слова в тетрадь.
+dictionary|ˈdɪkʃənri|словарь|Look it up in the dictionary.|Посмотри это в словаре.
+page|peɪdʒ|страница|Read the next page.|Прочитайте следующую страницу.
+pen|pen|ручка|Can I have a pen?|Можно ручку?
+pencil|ˈpensl|карандаш|Draw with a pencil.|Рисуй карандашом.
+rubber|ˈrʌbə|ластик; резина|I need a pencil and a rubber.|Мне нужны карандаш и ластик.
+ruler|ˈruːlə|линейка|This ruler is thirty centimetres long.|Эта линейка длиной тридцать сантиметров.
+paper|ˈpeɪpə|бумага|I need some paper.|Мне нужна бумага.
+board|bɔːd|доска|Look at the board, please.|Посмотрите на доску, пожалуйста.
+homework|ˈhəʊmwɜːk|домашнее задание|I do my homework in the evening.|Я делаю домашнее задание вечером.
+exercise|ˈeksəsaɪz|упражнение|This exercise is easy.|Это упражнение лёгкое.
+exam|ɪɡˈzæm|экзамен|I have an exam tomorrow.|У меня завтра экзамен.
+test|test|тест, контрольная|We have a test on Friday.|У нас в пятницу контрольная.
+mark|mɑːk|оценка, отметка|I got a good mark.|Я получил хорошую оценку.
+mistake|mɪˈsteɪk|ошибка|There is a mistake here.|Здесь ошибка.
+correct|kəˈrekt|правильный; исправлять|Your answer is correct.|Ваш ответ правильный.
+wrong|rɒŋ|неправильный|This is the wrong address.|Это неправильный адрес.
+letter|ˈletə|буква; письмо|A is the first letter.|A — первая буква.
+sentence|ˈsentəns|предложение (текст)|Read this sentence again.|Прочитайте это предложение ещё раз.
+text|tekst|текст|The text is not long.|Текст недлинный.
+story|ˈstɔːri|рассказ, история|Tell me a story.|Расскажи мне историю.
+subject|ˈsʌbdʒɪkt|предмет (школьный), тема|English is my favourite subject.|Английский — мой любимый предмет.
+maths|mæθs|математика|Maths is difficult for me.|Математика для меня трудная.
+history|ˈhɪstri|история (наука)|I like history books.|Я люблю книги по истории.
+science|ˈsaɪəns|наука|Science is interesting.|Наука — это интересно.
+spell|spel|произносить по буквам|How do you spell your name?|Как пишется ваше имя?
+practise|ˈpræktɪs|практиковаться, тренироваться|I practise English every day.|Я практикую английский каждый день.
+pass|pɑːs|сдать (экзамен); передавать|I want to pass the exam.|Я хочу сдать экзамен.

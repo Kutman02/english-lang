@@ -1,0 +1,20 @@
+# У меня есть: have и has
+> I have a car. She has a car.
+«У меня есть» по-английски — *I have*, дословно «я имею». Начинаем с человека.
+| I, you, we, they | have | I have a sister.
+| he, she, it | has | He has a sister.
+Для вопроса и отрицания нужен помощник *do* или *does*. После *does* глагол снова *have*:
+| Do you have…? | I don't have… | I don't have a car.
+| Does she have…? | She doesn't have… | She doesn't have a car.
+Вы встретите и вариант *have got*: *I've got a car*. Значит он то же самое.
++ We have two tickets. | У нас есть два билета.
++ Does he have a job? | У него есть работа?
+---
+? I ___ two brothers. | have / has / am | У меня два брата. | С *I* говорим *have*.
+? My sister ___ a cat. | has / have / is | У моей сестры есть кошка. | *My sister* — это *she*, поэтому *has*.
+? Do you ___ a pen? | have / has / having | У тебя есть ручка? | После *do* глагол в обычной форме: *have*.
+? He ___ any money. | doesn't have / hasn't have / don't have | У него нет денег. | С *he* помощник *doesn't*, после него *have*.
+= A week ___ seven days. | has | В неделе семь дней. | *A week* — это *it*, поэтому *has*.
+= ___ she have children? | Does | У неё есть дети? | Вопрос с *she* начинается с *does*.
+~ We don't have a car. | У нас нет машины. | *Don't* стоит перед *have*.
+~ Do they have a big house? | У них большой дом? | Сначала *do*, потом *they*, потом *have*.

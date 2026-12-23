@@ -1,0 +1,22 @@
+# In, on, at: когда и где
+> at six, on Monday, in May
+О времени:
+| at | точное время | at six o'clock, at night
+| on | дни и даты | on Monday, on 5 May
+| in | месяцы, годы, части дня | in May, in 2026, in the morning
+О месте:
+| at | точка | at the bus stop, at home, at work
+| on | поверхность | on the table, on the wall
+| in | внутри | in the box, in London
+Со словами *today, tomorrow, yesterday, this, next, last, every* предлог не нужен: *See you next Monday.*
++ My birthday is in June. | Мой день рождения в июне.
++ I am at work. | Я на работе.
+---
+? The lesson starts ___ nine o'clock. | at / in / on | Урок начинается в девять часов. | Точное время — *at*.
+? I don't work ___ Sunday. | on / in / at | Я не работаю в воскресенье. | Дни недели — *on*.
+? It is cold ___ winter. | in / on / at | Зимой холодно. | Времена года — *in*.
+? The picture is ___ the wall. | on / in / at | Картина на стене. | Поверхность — *on*.
+? See you ___ week. | next / on next / in next | Увидимся на следующей неделе. | Перед *next* предлог не ставят.
+= She lives ___ Paris. | in | Она живёт в Париже. | Внутри города — *in*.
+= My parents are ___ home. | at | Мои родители дома. | Устойчивое выражение *at home*.
+~ I drink tea in the morning. | Я пью чай утром. | Части дня — *in the morning*.

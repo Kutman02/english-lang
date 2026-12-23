@@ -1,0 +1,41 @@
+# Транспорт и поездки
+car|kɑː|машина, автомобиль|My car is red.|Моя машина красная.
+bus|bʌs|автобус|The bus is late.|Автобус опаздывает.
+train|treɪn|поезд|The train leaves at ten.|Поезд отправляется в десять.
+tram|træm|трамвай|This tram goes to the station.|Этот трамвай идёт до вокзала.
+taxi|ˈtæksi|такси|Let's take a taxi.|Давай возьмём такси.
+bicycle|ˈbaɪsɪkl|велосипед|I have a new bicycle.|У меня новый велосипед.
+motorbike|ˈməʊtəbaɪk|мотоцикл|His motorbike is very fast.|Его мотоцикл очень быстрый.
+plane|pleɪn|самолёт|The plane is in the sky.|Самолёт в небе.
+ship|ʃɪp|корабль|This ship goes to Italy.|Этот корабль идёт в Италию.
+boat|bəʊt|лодка|We have a small boat.|У нас есть маленькая лодка.
+underground|ˈʌndəɡraʊnd|метро|I go to work by underground.|Я езжу на работу на метро.
+lorry|ˈlɒri|грузовик|He drives a lorry.|Он водит грузовик.
+airport|ˈeəpɔːt|аэропорт|The airport is far from the city.|Аэропорт далеко от города.
+station|ˈsteɪʃn|вокзал, станция|Meet me at the station.|Встреть меня на вокзале.
+bus stop|ˈbʌs stɒp|автобусная остановка|The bus stop is over there.|Автобусная остановка вон там.
+platform|ˈplætfɔːm|платформа|The train is on platform two.|Поезд на второй платформе.
+ticket|ˈtɪkɪt|билет|I have a ticket to London.|У меня билет до Лондона.
+passport|ˈpɑːspɔːt|паспорт|Show me your passport, please.|Покажите ваш паспорт, пожалуйста.
+visa|ˈviːzə|виза|Do I need a visa?|Мне нужна виза?
+luggage|ˈlʌɡɪdʒ|багаж|Where is my luggage?|Где мой багаж?
+suitcase|ˈsuːtkeɪs|чемодан|My suitcase is very heavy.|Мой чемодан очень тяжёлый.
+backpack|ˈbækpæk|рюкзак|I travel with a backpack.|Я путешествую с рюкзаком.
+driver|ˈdraɪvə|водитель|The driver knows the way.|Водитель знает дорогу.
+passenger|ˈpæsɪndʒə|пассажир|Every passenger needs a ticket.|Каждому пассажиру нужен билет.
+pilot|ˈpaɪlət|пилот, лётчик|My cousin is a pilot.|Мой двоюродный брат пилот.
+trip|trɪp|поездка|Have a good trip!|Хорошей поездки!
+travel|ˈtrævl|путешествовать|I love to travel.|Я люблю путешествовать.
+journey|ˈdʒɜːni|путь, путешествие|It is a long journey.|Это долгий путь.
+holiday|ˈhɒlədeɪ|отпуск, праздник|I am on holiday this week.|Я в отпуске на этой неделе.
+flight|flaɪt|рейс, полёт|Our flight is at six.|Наш рейс в шесть.
+seat|siːt|место (сиденье)|Is this seat free?|Это место свободно?
+timetable|ˈtaɪmteɪbl|расписание|Look at the timetable.|Посмотри на расписание.
+delay|dɪˈleɪ|задержка|There is a delay of one hour.|Задержка один час.
+border|ˈbɔːdə|граница|We are at the border.|Мы на границе.
+abroad|əˈbrɔːd|за границей, за границу|My sister lives abroad.|Моя сестра живёт за границей.
+petrol|ˈpetrəl|бензин|The car needs petrol.|Машине нужен бензин.
+wheel|wiːl|колесо|A bus has a big wheel.|У автобуса большое колесо.
+speed|spiːd|скорость|The speed of this train is high.|Скорость этого поезда высокая.
+fast|fɑːst|быстрый, быстро|You speak too fast.|Вы говорите слишком быстро.
+slow|sləʊ|медленный|This bus is very slow.|Этот автобус очень медленный.

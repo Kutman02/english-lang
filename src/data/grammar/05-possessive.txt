@@ -1,0 +1,20 @@
+# Чей? My, your и 's
+> my car, Anna's car
+У каждого местоимения есть пара, которая отвечает на вопрос «чей?»:
+| I — my | you — your | It is my bag.
+| he — his | she — her | Her name is Kate.
+| we — our | they — their | Our house is small.
+| it — its | — | The dog has its ball.
+Если называем человека, добавляем *'s*: *Anna's phone* — телефон Анны. Сначала владелец, потом предмет, то есть наоборот, чем в русском.
+Если владельцев несколько и слово уже кончается на *-s*, ставим только апостроф: *my parents' house*.
++ This is my brother's room. | Это комната моего брата.
++ Their car is red. | Их машина красная.
+---
+? This is Kate. ___ brother is a doctor. | Her / His / She | Это Кейт. Её брат врач. | Кейт — *she*, поэтому «её» — *her*.
+? We live here. This is ___ house. | our / we / their | Мы живём здесь. Это наш дом. | *We* — *our*.
+? This is ___ car. | Tom's / Tom / car's Tom | Это машина Тома. | Владелец с *'s* стоит перед предметом: *Tom's car*.
+? They love ___ children. | their / they / them | Они любят своих детей. | Чьих детей? *Their*. Слова «свой» в английском нет.
+= He is my friend. ___ name is Max. | His | Он мой друг. Его зовут Макс. | *He* — *his*.
+= It is my ___ phone. (sister) | sister's | Это телефон моей сестры. | К владельцу добавляем *'s*.
+~ What is your name? | Как вас зовут? | *Your* стоит перед словом *name*.
+~ My father's office is in the centre. | Офис моего отца в центре. | Сначала владелец с *'s*, потом предмет.

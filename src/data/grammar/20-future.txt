@@ -1,0 +1,22 @@
+# Будущее: going to и will
+> I am going to travel. I will help you.
+Для планов, которые уже решены, берём *to be going to*:
+| I | am going to | I am going to buy a car.
+| he, she, it | is going to | She is going to cook.
+| you, we, they | are going to | We are going to move.
+Для решения, принятого в эту минуту, обещания или предположения берём *will*. Он одинаков для всех, коротко *'ll*, а «не» — *won't*:
+| решил сейчас | It's cold. I'll close the window.
+| обещание | I will call you tomorrow.
+| думаю, что будет | I think it will rain.
+После *going to* и *will* глагол стоит в обычной форме.
++ What are you going to do? | Что ты собираешься делать?
++ I won't be late. | Я не опоздаю.
+---
+? She ___ to visit her parents. | is going / going / will going | Она собирается навестить родителей. | План: *is* + *going to*.
+? I promise I ___ you. | will help / will to help / will helping | Обещаю, я тебе помогу. | После *will* обычный глагол без *to*.
+? They are going to ___ a house. | buy / buying / bought | Они собираются купить дом. | После *going to* обычная форма.
+? Don't worry, I ___ forget. | won't / don't will / am not | Не волнуйся, я не забуду. | *Will not* коротко — *won't*.
+= We are ___ to watch a film tonight. | going | Сегодня вечером мы собираемся посмотреть фильм. | Выражение *are going to*.
+= I think it ___ be cold tomorrow. | will / 'll | Думаю, завтра будет холодно. | Предположение после *I think* — *will*.
+~ Are you going to call him? | Ты собираешься ему звонить? | В вопросе *are* идёт первым.
+~ I will send you a message. | Я отправлю тебе сообщение. | *Will*, глагол, кому, что.

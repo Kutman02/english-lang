@@ -1,0 +1,41 @@
+# Природа и погода
+weather|ˈweðə|погода|The weather is nice today.|Сегодня хорошая погода.
+sun|sʌn|солнце|The sun is hot.|Солнце горячее.
+sunny|ˈsʌni|солнечный|It is a sunny day.|Сегодня солнечный день.
+rain|reɪn|дождь|I like summer rain.|Я люблю летний дождь.
+snow|snəʊ|снег|There is snow on the roof.|На крыше снег.
+wind|wɪnd|ветер|The wind is very strong.|Ветер очень сильный.
+windy|ˈwɪndi|ветреный|It is windy near the sea.|У моря ветрено.
+cloud|klaʊd|облако|There is one cloud in the sky.|На небе одно облако.
+cloudy|ˈklaʊdi|облачный|It is cloudy this morning.|Сегодня утром облачно.
+fog|fɒɡ|туман|I can't see in this fog.|Я ничего не вижу в этом тумане.
+storm|stɔːm|буря, гроза|There is a storm at sea.|На море буря.
+sky|skaɪ|небо|The sky is clear tonight.|Сегодня вечером небо ясное.
+star|stɑː|звезда|I can see a bright star.|Я вижу яркую звезду.
+moon|muːn|луна|The moon is full tonight.|Сегодня полная луна.
+earth|ɜːθ|земля, Земля|The earth goes round the sun.|Земля вращается вокруг солнца.
+air|eə|воздух|The air is clean here.|Воздух здесь чистый.
+fire|ˈfaɪə|огонь, пожар|Sit near the fire.|Сядь у огня.
+sea|siː|море|The sea is warm in July.|Море тёплое в июле.
+ocean|ˈəʊʃn|океан|The ocean is very deep.|Океан очень глубокий.
+river|ˈrɪvə|река|We swim in the river.|Мы плаваем в реке.
+lake|leɪk|озеро|Issyk-Kul is a big lake.|Иссык-Куль — большое озеро.
+beach|biːtʃ|пляж|The beach is near the hotel.|Пляж рядом с отелем.
+island|ˈaɪlənd|остров|They live on a small island.|Они живут на маленьком острове.
+mountain|ˈmaʊntɪn|гора|There is snow on the mountain.|На горе снег.
+hill|hɪl|холм|Our house is on a hill.|Наш дом на холме.
+forest|ˈfɒrɪst|лес|Wolves live in the forest.|Волки живут в лесу.
+tree|triː|дерево|There is a big tree here.|Здесь большое дерево.
+flower|ˈflaʊə|цветок|This flower is for you.|Этот цветок для тебя.
+grass|ɡrɑːs|трава|The cow eats grass.|Корова ест траву.
+leaf|liːf|лист (дерева)|The leaf is yellow.|Лист жёлтый.
+plant|plɑːnt|растение; сажать|This plant needs water.|Этому растению нужна вода.
+field|fiːld|поле|The horses are in the field.|Лошади в поле.
+desert|ˈdezət|пустыня|It is very hot in the desert.|В пустыне очень жарко.
+stone|stəʊn|камень|The house is made of stone.|Дом сделан из камня.
+sand|sænd|песок|Children play in the sand.|Дети играют в песке.
+nature|ˈneɪtʃə|природа|I love nature.|Я люблю природу.
+degree|dɪˈɡriː|градус; учёная степень|It is one degree today.|Сегодня один градус.
+rainbow|ˈreɪnbəʊ|радуга|Look, a rainbow!|Смотри, радуга!
+north|nɔːθ|север|It is cold in the north.|На севере холодно.
+south|saʊθ|юг|We go to the south in summer.|Летом мы едем на юг.

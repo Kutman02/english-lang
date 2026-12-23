@@ -1,0 +1,41 @@
+# Одежда и цвета
+clothes|kləʊðz|одежда|I need warm clothes.|Мне нужна тёплая одежда.
+shirt|ʃɜːt|рубашка|He has a white shirt.|У него белая рубашка.
+T-shirt|ˈtiː ʃɜːt|футболка|I wear a T-shirt in summer.|Летом я ношу футболку.
+trousers|ˈtraʊzəz|брюки|These trousers are too long.|Эти брюки слишком длинные.
+jeans|dʒiːnz|джинсы|My jeans are blue.|Мои джинсы синие.
+shorts|ʃɔːts|шорты|He plays tennis in shorts.|Он играет в теннис в шортах.
+skirt|skɜːt|юбка|Her skirt is short.|Её юбка короткая.
+dress|dres|платье|What a beautiful dress!|Какое красивое платье!
+suit|suːt|костюм|He wears a suit to work.|Он ходит на работу в костюме.
+jacket|ˈdʒækɪt|куртка, пиджак|Take your jacket, it is cold.|Возьми куртку, холодно.
+coat|kəʊt|пальто|My winter coat is black.|Моё зимнее пальто чёрное.
+sweater|ˈswetə|свитер|This sweater is very warm.|Этот свитер очень тёплый.
+hat|hæt|шляпа, шапка|She has a nice hat.|У неё красивая шляпа.
+cap|kæp|кепка|The boy wears a red cap.|Мальчик носит красную кепку.
+scarf|skɑːf|шарф|I have a long scarf.|У меня длинный шарф.
+gloves|ɡlʌvz|перчатки|My gloves are in my pocket.|Мои перчатки в кармане.
+socks|sɒks|носки|These socks are wet.|Эти носки мокрые.
+shoes|ʃuːz|туфли, обувь|My shoes are new.|Мои туфли новые.
+boots|buːts|ботинки, сапоги|I wear boots in winter.|Зимой я ношу ботинки.
+trainers|ˈtreɪnəz|кроссовки|I run in these trainers.|Я бегаю в этих кроссовках.
+belt|belt|ремень, пояс|I need a belt for these jeans.|Мне нужен ремень к этим джинсам.
+pocket|ˈpɒkɪt|карман|The key is in my pocket.|Ключ у меня в кармане.
+button|ˈbʌtn|пуговица, кнопка|Press this button.|Нажмите эту кнопку.
+ring|rɪŋ|кольцо; звонить|It is a gold ring.|Это золотое кольцо.
+glasses|ˈɡlɑːsɪz|очки|I can't read without glasses.|Я не могу читать без очков.
+size|saɪz|размер|What size are you?|Какой у вас размер?
+fashion|ˈfæʃn|мода|She likes fashion.|Она любит моду.
+colour|ˈkʌlə|цвет|What colour is your car?|Какого цвета твоя машина?
+red|red|красный|The apple is red.|Яблоко красное.
+blue|bluː|синий, голубой|The sky is blue.|Небо голубое.
+green|ɡriːn|зелёный|The grass is green.|Трава зелёная.
+yellow|ˈjeləʊ|жёлтый|The sun is yellow.|Солнце жёлтое.
+black|blæk|чёрный|I drink black coffee.|Я пью чёрный кофе.
+white|waɪt|белый|The snow is white.|Снег белый.
+grey|ɡreɪ|серый|The sky is grey today.|Небо сегодня серое.
+brown|braʊn|коричневый|The bear is brown.|Медведь коричневый.
+pink|pɪŋk|розовый|The girl has a pink dress.|У девочки розовое платье.
+purple|ˈpɜːpl|фиолетовый|These flowers are purple.|Эти цветы фиолетовые.
+dark|dɑːk|тёмный|It is dark in the room.|В комнате темно.
+bright|braɪt|яркий|The sun is very bright.|Солнце очень яркое.

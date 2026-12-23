@@ -1,0 +1,41 @@
+# Числа
+zero|ˈzɪərəʊ|ноль|It is zero degrees today.|Сегодня ноль градусов.
+one|wʌn|один|I have one brother.|У меня один брат.
+two|tuː|два|We need two tickets.|Нам нужно два билета.
+three|θriː|три|She has three cats.|У неё три кошки.
+four|fɔː|четыре|A car has four wheels.|У машины четыре колеса.
+five|faɪv|пять|I get up at five.|Я встаю в пять.
+six|sɪks|шесть|The shop closes at six.|Магазин закрывается в шесть.
+seven|ˈsevn|семь|A week has seven days.|В неделе семь дней.
+eight|eɪt|восемь|I sleep eight hours.|Я сплю восемь часов.
+nine|naɪn|девять|The lesson starts at nine.|Урок начинается в девять.
+ten|ten|десять|Wait ten minutes, please.|Подождите десять минут, пожалуйста.
+eleven|ɪˈlevn|одиннадцать|My son is eleven.|Моему сыну одиннадцать.
+twelve|twelv|двенадцать|A year has twelve months.|В году двенадцать месяцев.
+thirteen|ˌθɜːˈtiːn|тринадцать|She is thirteen years old.|Ей тринадцать лет.
+fourteen|ˌfɔːˈtiːn|четырнадцать|There are fourteen people here.|Здесь четырнадцать человек.
+fifteen|ˌfɪfˈtiːn|пятнадцать|The bus comes in fifteen minutes.|Автобус придёт через пятнадцать минут.
+sixteen|ˌsɪksˈtiːn|шестнадцать|My room is number sixteen.|Мой номер шестнадцатый.
+seventeen|ˌsevnˈtiːn|семнадцать|He is seventeen now.|Сейчас ему семнадцать.
+eighteen|ˌeɪˈtiːn|восемнадцать|You can vote at eighteen.|Голосовать можно в восемнадцать.
+nineteen|ˌnaɪnˈtiːn|девятнадцать|I have nineteen dollars.|У меня девятнадцать долларов.
+twenty|ˈtwenti|двадцать|There are twenty students in class.|В классе двадцать учеников.
+thirty|ˈθɜːti|тридцать|June has thirty days.|В июне тридцать дней.
+forty|ˈfɔːti|сорок|My father is forty.|Моему отцу сорок.
+fifty|ˈfɪfti|пятьдесят|It costs fifty pounds.|Это стоит пятьдесят фунтов.
+sixty|ˈsɪksti|шестьдесят|An hour has sixty minutes.|В часе шестьдесят минут.
+seventy|ˈsevnti|семьдесят|My grandmother is seventy.|Моей бабушке семьдесят.
+eighty|ˈeɪti|восемьдесят|The hotel has eighty rooms.|В отеле восемьдесят номеров.
+ninety|ˈnaɪnti|девяносто|The film is ninety minutes long.|Фильм идёт девяносто минут.
+hundred|ˈhʌndrəd|сто|One hundred people live here.|Здесь живёт сто человек.
+thousand|ˈθaʊznd|тысяча|I know one thousand words.|Я знаю тысячу слов.
+million|ˈmɪljən|миллион|One million people live there.|Там живёт миллион человек.
+first|fɜːst|первый|This is my first lesson.|Это мой первый урок.
+second|ˈsekənd|второй; секунда|He lives on the second floor.|Он живёт на втором этаже.
+third|θɜːd|третий|Today is the third of May.|Сегодня третье мая.
+half|hɑːf|половина|I want half of the apple.|Я хочу половину яблока.
+quarter|ˈkwɔːtə|четверть|It is a quarter past two.|Сейчас четверть третьего.
+once|wʌns|один раз, однажды|I go there once a week.|Я хожу туда раз в неделю.
+twice|twaɪs|дважды|I called you twice.|Я звонил тебе дважды.
+pair|peə|пара|I need a new pair of shoes.|Мне нужна новая пара обуви.
+number|ˈnʌmbə|номер, число|What is your phone number?|Какой у вас номер телефона?

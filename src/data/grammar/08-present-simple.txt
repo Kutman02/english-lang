@@ -1,0 +1,21 @@
+# Present Simple: то, что бывает всегда
+> I work. She works.
+Так говорят о привычках, фактах и о том, что повторяется: «я работаю в банке», «она рано встаёт».
+Глагол почти не меняется. Но с *he, she, it* к нему добавляется *-s*:
+| I, you, we, they | work | I work in a bank.
+| he, she, it | works | She works in a bank.
+Как добавлять *-s*:
+| обычно | -s | live — lives
+| после s, sh, ch, x, o | -es | watch — watches, go — goes
+| согласная + y | -ies | study — studies
++ My father drives a bus. | Мой отец водит автобус.
++ We live in a small town. | Мы живём в небольшом городке.
+---
+? She ___ in a hospital. | works / work / working | Она работает в больнице. | С *she* к глаголу добавляем *-s*.
+? My parents ___ in a village. | live / lives / living | Мои родители живут в деревне. | *My parents* — это *they*, окончание не нужно.
+? He ___ to work by bus. | goes / go / gos | Он ездит на работу на автобусе. | *Go* с *he* превращается в *goes*.
+? I ___ coffee in the morning. | drink / drinks / am drink | Я пью кофе утром. | С *I* глагол без окончания и без *am*.
+= Tom ___ (watch) TV every evening. | watches | Том смотрит телевизор каждый вечер. | После *ch* добавляем *-es*.
+= My sister ___ (study) English. | studies | Моя сестра изучает английский. | Согласная + *y* превращается в *-ies*.
+~ The shop opens at nine. | Магазин открывается в девять. | *The shop* — это *it*, поэтому *opens*.
+~ They play football on Sunday. | Они играют в футбол в воскресенье. | Кто, что делает, во что, когда.

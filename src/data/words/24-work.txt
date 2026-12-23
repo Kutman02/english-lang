@@ -1,0 +1,41 @@
+# Работа и профессии
+job|dʒɒb|работа, должность|She has a good job.|У неё хорошая работа.
+office|ˈɒfɪs|офис|The office is on the third floor.|Офис на третьем этаже.
+company|ˈkʌmpəni|компания|He works for a big company.|Он работает в большой компании.
+factory|ˈfæktri|завод, фабрика|My father works at a factory.|Мой отец работает на заводе.
+boss|bɒs|начальник|My boss is a nice person.|Мой начальник приятный человек.
+manager|ˈmænɪdʒə|менеджер, управляющий|I want to speak to the manager.|Я хочу поговорить с менеджером.
+colleague|ˈkɒliːɡ|коллега|This is my colleague Kate.|Это моя коллега Кейт.
+worker|ˈwɜːkə|рабочий, работник|He is a good worker.|Он хороший работник.
+secretary|ˈsekrətri|секретарь|The secretary answers the phone.|Секретарь отвечает на звонки.
+engineer|ˌendʒɪˈnɪə|инженер|My uncle is an engineer.|Мой дядя инженер.
+chef|ʃef|шеф-повар|The chef cooks great fish.|Шеф-повар отлично готовит рыбу.
+hairdresser|ˈheədresə|парикмахер|My hairdresser is very good.|Мой парикмахер очень хороший.
+police officer|pəˈliːs ɒfɪsə|полицейский|Ask the police officer.|Спроси полицейского.
+firefighter|ˈfaɪəfaɪtə|пожарный|A firefighter must be brave.|Пожарный должен быть смелым.
+lawyer|ˈlɔːjə|юрист, адвокат|You need a good lawyer.|Вам нужен хороший юрист.
+dentist|ˈdentɪst|стоматолог|I am afraid of the dentist.|Я боюсь стоматолога.
+farmer|ˈfɑːmə|фермер|The farmer has twenty cows.|У фермера двадцать коров.
+builder|ˈbɪldə|строитель|My husband is a builder.|Мой муж строитель.
+businessman|ˈbɪznəsmæn|бизнесмен|He is a rich businessman.|Он богатый бизнесмен.
+journalist|ˈdʒɜːnəlɪst|журналист|The journalist asks questions.|Журналист задаёт вопросы.
+artist|ˈɑːtɪst|художник|This artist is famous.|Этот художник знаменит.
+actor|ˈæktə|актёр|He is my favourite actor.|Он мой любимый актёр.
+singer|ˈsɪŋə|певец, певица|The singer has a beautiful voice.|У певицы красивый голос.
+writer|ˈraɪtə|писатель|Chekhov is a famous writer.|Чехов — знаменитый писатель.
+cleaner|ˈkliːnə|уборщик|The cleaner comes at six.|Уборщик приходит в шесть.
+programmer|ˈprəʊɡræmə|программист|A programmer works with computers.|Программист работает с компьютерами.
+salary|ˈsæləri|зарплата|My salary is not high.|Моя зарплата невысокая.
+meeting|ˈmiːtɪŋ|встреча, совещание|The meeting starts at ten.|Совещание начинается в десять.
+project|ˈprɒdʒekt|проект|We have a new project.|У нас новый проект.
+business|ˈbɪznəs|бизнес, дело|They have a small business.|У них небольшой бизнес.
+team|tiːm|команда|Our team is the best.|Наша команда лучшая.
+interview|ˈɪntəvjuː|собеседование, интервью|I have a job interview today.|У меня сегодня собеседование.
+document|ˈdɒkjumənt|документ|Sign this document, please.|Подпишите этот документ, пожалуйста.
+report|rɪˈpɔːt|отчёт|I must write a report.|Я должен написать отчёт.
+contract|ˈkɒntrækt|договор, контракт|Read the contract carefully.|Внимательно прочитайте договор.
+experience|ɪkˈspɪəriəns|опыт|Do you have work experience?|У вас есть опыт работы?
+career|kəˈrɪə|карьера|My career is important to me.|Моя карьера важна для меня.
+skill|skɪl|навык, умение|Cooking is a useful skill.|Готовка — полезный навык.
+retired|rɪˈtaɪəd|на пенсии|My grandfather is retired.|Мой дедушка на пенсии.
+unemployed|ˌʌnɪmˈplɔɪd|безработный|He is unemployed now.|Он сейчас безработный.

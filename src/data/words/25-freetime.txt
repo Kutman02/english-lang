@@ -1,0 +1,41 @@
+# Досуг, спорт, техника
+hobby|ˈhɒbi|хобби|My hobby is music.|Моё хобби — музыка.
+game|ɡeɪm|игра|This game is fun.|Эта игра весёлая.
+sport|spɔːt|спорт|What sport do you like?|Какой спорт тебе нравится?
+football|ˈfʊtbɔːl|футбол|We play football on Sunday.|Мы играем в футбол в воскресенье.
+basketball|ˈbɑːskɪtbɔːl|баскетбол|Tall people play basketball.|Высокие люди играют в баскетбол.
+tennis|ˈtenɪs|теннис|She plays tennis very well.|Она очень хорошо играет в теннис.
+chess|tʃes|шахматы|My grandfather plays chess.|Мой дедушка играет в шахматы.
+gym|dʒɪm|спортзал|I go to the gym after work.|Я хожу в спортзал после работы.
+ball|bɔːl|мяч|The dog has the ball.|Мяч у собаки.
+player|ˈpleɪə|игрок|He is our best player.|Он наш лучший игрок.
+match|mætʃ|матч; спичка|The match starts at eight.|Матч начинается в восемь.
+race|reɪs|гонка, забег|I want to win the race.|Я хочу выиграть гонку.
+music|ˈmjuːzɪk|музыка|I listen to music at home.|Я слушаю музыку дома.
+song|sɒŋ|песня|This is my favourite song.|Это моя любимая песня.
+guitar|ɡɪˈtɑː|гитара|Can you play the guitar?|Ты умеешь играть на гитаре?
+piano|piˈænəʊ|пианино|There is a piano in the hall.|В зале стоит пианино.
+concert|ˈkɒnsət|концерт|The concert is on Saturday.|Концерт в субботу.
+film|fɪlm|фильм|Let's watch a film.|Давай посмотрим фильм.
+magazine|ˌmæɡəˈziːn|журнал|She reads a fashion magazine.|Она читает журнал мод.
+newspaper|ˈnjuːzpeɪpə|газета|My father reads a newspaper.|Мой отец читает газету.
+news|njuːz|новости, новость|I have good news!|У меня хорошие новости!
+photo|ˈfəʊtəʊ|фотография|This is a photo of my family.|Это фотография моей семьи.
+camera|ˈkæmrə|фотоаппарат, камера|My camera is very old.|Мой фотоаппарат очень старый.
+party|ˈpɑːti|вечеринка|Come to my party on Friday.|Приходи ко мне на вечеринку в пятницу.
+phone|fəʊn|телефон|My phone is on the table.|Мой телефон на столе.
+computer|kəmˈpjuːtə|компьютер|I work on a computer.|Я работаю на компьютере.
+laptop|ˈlæptɒp|ноутбук|My laptop is in the bag.|Мой ноутбук в сумке.
+internet|ˈɪntənet|интернет|The internet is slow today.|Интернет сегодня медленный.
+website|ˈwebsaɪt|сайт|This website is useful.|Этот сайт полезный.
+email|ˈiːmeɪl|электронная почта, электронное письмо|Send me an email, please.|Отправьте мне электронное письмо, пожалуйста.
+message|ˈmesɪdʒ|сообщение|I have a new message.|У меня новое сообщение.
+password|ˈpɑːswɜːd|пароль|I can't remember my password.|Я не могу вспомнить свой пароль.
+video|ˈvɪdiəʊ|видео|Watch this video.|Посмотри это видео.
+television|ˈtelɪvɪʒn|телевизор, телевидение|The television is in the living room.|Телевизор в гостиной.
+radio|ˈreɪdiəʊ|радио|I listen to the radio in the car.|Я слушаю радио в машине.
+programme|ˈprəʊɡræm|передача, программа|This programme is about animals.|Эта передача о животных.
+screen|skriːn|экран|My phone has a big screen.|У моего телефона большой экран.
+fishing|ˈfɪʃɪŋ|рыбалка|I go fishing with my father.|Я хожу на рыбалку с отцом.
+camping|ˈkæmpɪŋ|поход с палатками, кемпинг|We go camping every summer.|Мы ходим в поход каждое лето.
+toy|tɔɪ|игрушка|The baby has a new toy.|У малыша новая игрушка.

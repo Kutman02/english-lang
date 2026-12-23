@@ -1,0 +1,21 @@
+# Some, any, much, many
+> some milk, many books
+Английский делит предметы на те, что считают штуками (*an apple, two apples*), и те, что не считают (*milk, bread, money, water*). У вторых нет формы на *-s* и артикля *a*.
+| some | немного, несколько | I have some milk.
+| any | в вопросах и с «не» | I don't have any milk.
+| many | много, считаем | many friends
+| much | много, не считаем | much time
+| a lot of | много, для всего | a lot of friends, a lot of time
+*Much* и *many* чаще живут в вопросах и отрицаниях. В обычном предложении лучше *a lot of*.
+Предлагая или прося, в вопросе говорят *some*: *Would you like some tea?*
++ How much money do you have? | Сколько у тебя денег?
++ There aren't any eggs. | Яиц нет.
+---
+? How ___ apples do we need? | many / much / any | Сколько нам нужно яблок? | Яблоки считаем: *how many*.
+? How ___ time do we have? | much / many / some | Сколько у нас времени? | Время не считаем штуками: *how much*.
+? I don't have ___ money. | any / some / many | У меня нет денег. | После «не» ставим *any*.
+? There is ___ bread on the table. | some / any / many | На столе есть хлеб. | Обычное предложение: *some*.
+= She has a ___ of friends. | lot | У неё много друзей. | Устойчивое выражение *a lot of*.
+= Are there ___ shops near here? | any | Здесь рядом есть магазины? | В вопросе ставим *any*.
+~ I don't drink much coffee. | Я пью мало кофе. | Кофе не считаем, поэтому *much*.
+~ How many sisters do you have? | Сколько у тебя сестёр? | *How many* + предметы + вопрос с *do*.

@@ -1,0 +1,41 @@
+# Покупки и деньги
+shop|ʃɒp|магазин|The shop is closed now.|Магазин сейчас закрыт.
+shopping|ˈʃɒpɪŋ|покупки, шопинг|We go shopping on Sunday.|Мы ходим за покупками в воскресенье.
+money|ˈmʌni|деньги|I have no money today.|У меня сегодня нет денег.
+price|praɪs|цена|The price is too high.|Цена слишком высокая.
+cash|kæʃ|наличные|Can I pay in cash?|Можно заплатить наличными?
+credit card|ˈkredɪt kɑːd|кредитная карта|I pay with a credit card.|Я плачу кредитной картой.
+coin|kɔɪn|монета|I have one coin in my pocket.|У меня в кармане одна монета.
+wallet|ˈwɒlɪt|кошелёк|I can't find my wallet.|Я не могу найти свой кошелёк.
+cheap|tʃiːp|дешёвый|This phone is cheap.|Этот телефон дешёвый.
+expensive|ɪkˈspensɪv|дорогой (о цене)|That watch is expensive.|Те часы дорогие.
+free|friː|свободный, бесплатный|Water is free here.|Вода здесь бесплатная.
+sale|seɪl|распродажа, продажа|There is a sale this week.|На этой неделе распродажа.
+discount|ˈdɪskaʊnt|скидка|Is there a discount for students?|Есть скидка для студентов?
+receipt|rɪˈsiːt|чек|Keep the receipt, please.|Сохраните чек, пожалуйста.
+customer|ˈkʌstəmə|покупатель, клиент|The customer wants a big size.|Покупатель хочет большой размер.
+shop assistant|ˈʃɒp əsɪstənt|продавец-консультант|Ask the shop assistant.|Спроси продавца.
+checkout|ˈtʃekaʊt|касса|Pay at the checkout, please.|Оплатите на кассе, пожалуйста.
+queue|kjuː|очередь|There is a long queue here.|Здесь длинная очередь.
+list|lɪst|список|Write a shopping list.|Напиши список покупок.
+gift|ɡɪft|подарок|This is a gift for my mum.|Это подарок для моей мамы.
+product|ˈprɒdʌkt|товар, продукт|This product is new.|Это новый товар.
+kilo|ˈkiːləʊ|килограмм|One kilo of apples, please.|Один килограмм яблок, пожалуйста.
+gram|ɡræm|грамм|One gram of gold is expensive.|Один грамм золота дорого стоит.
+litre|ˈliːtə|литр|I need a litre of milk.|Мне нужен литр молока.
+metre|ˈmiːtə|метр|The table is one metre long.|Длина стола — один метр.
+packet|ˈpækɪt|пачка, упаковка|Buy a packet of tea.|Купи пачку чая.
+piece|piːs|кусок|I want a piece of cake.|Я хочу кусок торта.
+jar|dʒɑː|банка (стеклянная)|There is a jar of honey here.|Здесь банка мёда.
+spend|spend|тратить|I spend a lot of money on food.|Я трачу много денег на еду.
+save|seɪv|экономить, спасать, сохранять|I want to save money for a car.|Я хочу накопить деньги на машину.
+lend|lend|давать взаймы|Can you lend me ten dollars?|Можешь одолжить мне десять долларов?
+borrow|ˈbɒrəʊ|брать взаймы|Can I borrow your pen?|Можно взять твою ручку?
+exchange|ɪksˈtʃeɪndʒ|обменивать; обмен|I want to exchange this shirt.|Я хочу обменять эту рубашку.
+try on|traɪ ˈɒn|примерять|Can I try on this dress?|Можно примерить это платье?
+quality|ˈkwɒləti|качество|The quality is very good.|Качество очень хорошее.
+online|ˌɒnˈlaɪn|онлайн, в интернете|I buy clothes online.|Я покупаю одежду в интернете.
+delivery|dɪˈlɪvəri|доставка|Delivery is free today.|Доставка сегодня бесплатная.
+parcel|ˈpɑːsl|посылка|There is a parcel for you.|Для вас посылка.
+pound|paʊnd|фунт|This coffee costs one pound.|Этот кофе стоит один фунт.
+dollar|ˈdɒlə|доллар|It is only one dollar.|Это всего один доллар.

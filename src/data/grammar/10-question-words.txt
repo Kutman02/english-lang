@@ -1,0 +1,20 @@
+# Где? Когда? Почему? Порядок слов в вопросе
+> Where do you live?
+Вопросительное слово ставим первым, а дальше идёт обычный вопрос с помощником:
+| Where | do you live? | Где ты живёшь?
+| What | does she want? | Чего она хочет?
+| When | does the film start? | Когда начинается фильм?
+С глаголом *to be* помощника нет: *Where is the bank?*
+*How* часто сочетается с другими словами: *how old* — сколько лет, *how much* — сколько стоит, *how many* — сколько штук, *how often* — как часто.
+Если спрашиваем «кто это делает», помощник тоже не нужен: *Who lives here?*
++ Why do you learn English? | Почему ты учишь английский?
++ How old is your son? | Сколько лет вашему сыну?
+---
+? Where ___ you work? | do / are / does | Где ты работаешь? | *Work* — обычный глагол, с *you* нужен *do*.
+? What time ___ the train leave? | does / do / is | Во сколько отправляется поезд? | *The train* — это *it*, поэтому *does*.
+? ___ is your birthday? | When / Where / Who | Когда у тебя день рождения? | «Когда» — *when*.
+? Who ___ in this house? | lives / does live / live | Кто живёт в этом доме? | Спрашиваем «кто», поэтому без помощника, глагол с *-s*.
+= How ___ are you? (возраст) | old | Сколько тебе лет? | О возрасте спрашивают *How old*.
+= ___ does she want? (что) | What | Чего она хочет? | «Что» — *what*.
+~ Where do your parents live? | Где живут твои родители? | *Where*, помощник, кто, глагол.
+~ How much does this shirt cost? | Сколько стоит эта рубашка? | *How much*, помощник, что, глагол.

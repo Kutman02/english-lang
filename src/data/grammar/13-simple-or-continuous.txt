@@ -1,0 +1,18 @@
+# Обычно или сейчас? Два настоящих времени
+> I work every day. I am working now.
+По-русски «я работаю» подходит в обоих случаях. По-английски надо выбрать.
+| обычно, всегда, факт | I work | every day, usually, often
+| сейчас, в эти дни | I am working | now, at the moment, look!
+Некоторые глаголы почти никогда не ставят в форму с *-ing*, даже если речь о «сейчас»: *know, want, like, love, need, understand, believe*.
+Говорим *I want tea*, а не *I am wanting tea*.
++ She speaks three languages. | Она говорит на трёх языках.
++ She is speaking to her mother. | Она сейчас разговаривает с мамой.
+---
+? He ___ to work every day. | walks / is walking / walk | Он ходит на работу пешком каждый день. | *Every day* — это привычка: Present Simple.
+? Be quiet! The baby ___. | is sleeping / sleeps / sleep | Тише! Малыш спит. | Происходит сейчас: *is sleeping*.
+? I ___ some water. | want / am wanting / wants | Я хочу воды. | *Want* не ставят в форму с *-ing*.
+? What ___ now? | are you doing / do you do / you do | Что ты сейчас делаешь? | *Now* подсказывает: Continuous.
+= Look! It is ___ (rain). | raining | Смотри! Идёт дождь. | Видим это сейчас: *is raining*.
+= My father ___ (drink) tea every morning. | drinks | Мой отец пьёт чай каждое утро. | Привычка, и *he* требует *-s*.
+~ I don't understand this word. | Я не понимаю это слово. | *Understand* — без *-ing*, отрицание с *don't*.
+~ They are watching a film now. | Они сейчас смотрят фильм. | *Now* — значит *are watching*.

@@ -1,0 +1,23 @@
+# Past Simple: что вы сделали
+> I worked. I went.
+Так говорят о законченном действии в прошлом. Форма одна для всех: *I worked, she worked, they worked*.
+| обычно | -ed | work — worked
+| e в конце | -d | live — lived
+| согласная + y | -ied | study — studied
+| короткий слог | удваиваем | stop — stopped
+Самые частые глаголы меняются по-своему, их формы запоминают:
+| go — went | have — had | see — saw
+| do — did | buy — bought | come — came
+| get — got | eat — ate | take — took
+| make — made | say — said | give — gave
++ We watched a film last night. | Вчера вечером мы посмотрели фильм.
++ She bought a new dress. | Она купила новое платье.
+---
+? I ___ to the shop yesterday. | went / goed / go | Вчера я ходил в магазин. | *Go* меняется по-своему: *went*.
+? She ___ in London last year. | lived / lives / live | В прошлом году она жила в Лондоне. | *Last year* — прошлое: *lived*.
+? We ___ a good film on Saturday. | saw / seed / see | В субботу мы посмотрели хороший фильм. | *See* — *saw*.
+? He ___ breakfast at seven. | had / has / haved | Он позавтракал в семь. | *Have* — *had*, для всех одинаково.
+= I ___ (study) English at school. | studied | Я учил английский в школе. | *y* превращается в *-ied*.
+= They ___ (buy) a car last month. | bought | В прошлом месяце они купили машину. | *Buy* — *bought*.
+~ My father worked in a factory. | Мой отец работал на заводе. | Кто, глагол с *-ed*, где.
+~ The bus stopped near the school. | Автобус остановился возле школы. | Короткий слог удваивается: *stopped*.

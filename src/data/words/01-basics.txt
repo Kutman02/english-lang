@@ -1,0 +1,41 @@
+# Первые слова
+hello|həˈləʊ|здравствуйте, привет|Hello, my name is Anna.|Здравствуйте, меня зовут Анна.
+hi|haɪ|привет|Hi, how are you?|Привет, как дела?
+goodbye|ˌɡʊdˈbaɪ|до свидания|Goodbye, see you tomorrow.|До свидания, увидимся завтра.
+bye|baɪ|пока|Bye, have a good day!|Пока, хорошего дня!
+good morning|ɡʊd ˈmɔːnɪŋ|доброе утро|Good morning, Tom!|Доброе утро, Том!
+good evening|ɡʊd ˈiːvnɪŋ|добрый вечер|Good evening, Mr Brown.|Добрый вечер, мистер Браун.
+good night|ɡʊd ˈnaɪt|спокойной ночи|Good night, sleep well.|Спокойной ночи, хорошего сна.
+please|pliːz|пожалуйста (просьба)|Sit down, please.|Садитесь, пожалуйста.
+thank you|ˈθæŋk juː|спасибо|Thank you for your help.|Спасибо за вашу помощь.
+sorry|ˈsɒri|извините, простите|Sorry, I am late.|Извините, я опоздал.
+excuse me|ɪkˈskjuːz mi|извините (обращение)|Excuse me, where is the bank?|Извините, где банк?
+yes|jes|да|Yes, I am ready.|Да, я готов.
+no|nəʊ|нет|No, I don't know him.|Нет, я его не знаю.
+okay|əʊˈkeɪ|хорошо, ладно|Okay, let's go.|Хорошо, пойдём.
+welcome|ˈwelkəm|добро пожаловать|Welcome to our home!|Добро пожаловать в наш дом!
+of course|əv ˈkɔːs|конечно|Of course I can help you.|Конечно, я могу вам помочь.
+maybe|ˈmeɪbi|может быть|Maybe she is at home.|Может быть, она дома.
+name|neɪm|имя, название|What is your name?|Как вас зовут?
+Mr|ˈmɪstə|мистер, господин|Mr Smith is our teacher.|Мистер Смит — наш учитель.
+Mrs|ˈmɪsɪz|миссис, госпожа|Mrs Green lives here.|Миссис Грин живёт здесь.
+nice|naɪs|приятный, милый|She is a nice person.|Она приятный человек.
+fine|faɪn|в порядке, отлично|I am fine, thanks.|У меня всё в порядке, спасибо.
+help|help|помогать; помощь|Can you help me?|Вы можете мне помочь?
+question|ˈkwestʃən|вопрос|I have a question.|У меня есть вопрос.
+answer|ˈɑːnsə|ответ; отвечать|I know the answer.|Я знаю ответ.
+word|wɜːd|слово|What does this word mean?|Что значит это слово?
+language|ˈlæŋɡwɪdʒ|язык (речь)|English is an easy language.|Английский — лёгкий язык.
+English|ˈɪŋɡlɪʃ|английский|I am learning English.|Я учу английский.
+Russian|ˈrʌʃn|русский|Do you speak Russian?|Вы говорите по-русски?
+country|ˈkʌntri|страна|Canada is a big country.|Канада — большая страна.
+city|ˈsɪti|город (большой)|London is a big city.|Лондон — большой город.
+world|wɜːld|мир|I want to see the world.|Я хочу увидеть мир.
+thing|θɪŋ|вещь, предмет|What is this thing?|Что это за вещь?
+problem|ˈprɒbləm|проблема|We have a small problem.|У нас небольшая проблема.
+idea|aɪˈdɪə|идея|That is a good idea.|Это хорошая идея.
+example|ɪɡˈzɑːmpl|пример|Give me an example, please.|Приведите мне пример, пожалуйста.
+address|əˈdres|адрес|What is your address?|Какой у вас адрес?
+understand|ˌʌndəˈstænd|понимать|I don't understand you.|Я вас не понимаю.
+repeat|rɪˈpiːt|повторять|Can you repeat that, please?|Можете повторить, пожалуйста?
+mean|miːn|значить, иметь в виду|What do you mean?|Что вы имеете в виду?

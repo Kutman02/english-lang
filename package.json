@@ -1,22 +1,22 @@
 {
-  "name": "entr",
+  "name": "english-lang",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run check && tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "node scripts/check-words.mjs && node scripts/check-grammar.mjs"
   },
   "dependencies": {
-    "clsx": "^2.1.1",
+    "@fontsource-variable/geologica": "^5.3.1",
+    "@fontsource-variable/golos-text": "^5.3.1",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "react-icons": "^5.6.0",
-    "react-router-dom": "^7.14.2",
-    "react-wrap-balancer": "^1.1.1",
-    "tailwind-merge": "^3.5.0"
+    "react-router-dom": "^7.14.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -33,5 +33,6 @@
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.58.2",
     "vite": "^8.0.10"
-  }
+  },
+  "description": "English Lang from KutSoft: первые 1000 английских слов"
 }

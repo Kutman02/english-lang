@@ -1,0 +1,41 @@
+# Город
+street|striːt|улица|This street is very long.|Эта улица очень длинная.
+road|rəʊd|дорога|The road is wet.|Дорога мокрая.
+square|skweə|площадь; квадрат|Let's meet in the square.|Давай встретимся на площади.
+park|pɑːk|парк; парковать|The children are in the park.|Дети в парке.
+bridge|brɪdʒ|мост|There is a bridge over the river.|Через реку есть мост.
+building|ˈbɪldɪŋ|здание|This building is very tall.|Это здание очень высокое.
+centre|ˈsentə|центр|I live in the city centre.|Я живу в центре города.
+bank|bæŋk|банк; берег реки|The bank opens at nine.|Банк открывается в девять.
+post office|ˈpəʊst ɒfɪs|почта (отделение)|Is there a post office near here?|Здесь рядом есть почта?
+hospital|ˈhɒspɪtl|больница|He is in hospital now.|Он сейчас в больнице.
+pharmacy|ˈfɑːməsi|аптека|The pharmacy is next to the bank.|Аптека рядом с банком.
+police station|pəˈliːs steɪʃn|полицейский участок|Where is the police station?|Где полицейский участок?
+library|ˈlaɪbrəri|библиотека|It is quiet in the library.|В библиотеке тихо.
+museum|mjuˈziːəm|музей|The museum is free today.|Музей сегодня бесплатный.
+theatre|ˈθɪətə|театр|We go to the theatre once a month.|Мы ходим в театр раз в месяц.
+cinema|ˈsɪnəmə|кинотеатр, кино|Let's go to the cinema.|Пойдём в кино.
+church|tʃɜːtʃ|церковь|This church is very old.|Эта церковь очень старая.
+mosque|mɒsk|мечеть|There is a mosque in our street.|На нашей улице есть мечеть.
+hotel|həʊˈtel|гостиница, отель|Our hotel is near the sea.|Наш отель недалеко от моря.
+market|ˈmɑːkɪt|рынок|I buy fruit at the market.|Я покупаю фрукты на рынке.
+supermarket|ˈsuːpəmɑːkɪt|супермаркет|The supermarket is open now.|Супермаркет сейчас открыт.
+bakery|ˈbeɪkəri|пекарня|The bakery sells hot bread.|Пекарня продаёт горячий хлеб.
+stadium|ˈsteɪdiəm|стадион|The stadium is full today.|Стадион сегодня полон.
+swimming pool|ˈswɪmɪŋ puːl|бассейн|The hotel has a swimming pool.|В отеле есть бассейн.
+zoo|zuː|зоопарк|We can see lions at the zoo.|В зоопарке можно увидеть львов.
+castle|ˈkɑːsl|замок (крепость)|The king lives in a castle.|Король живёт в замке.
+tower|ˈtaʊə|башня|The tower is one hundred metres high.|Высота башни — сто метров.
+village|ˈvɪlɪdʒ|деревня|My village is in the mountains.|Моя деревня в горах.
+town|taʊn|городок, небольшой город|This is a small town.|Это небольшой городок.
+capital|ˈkæpɪtl|столица|Paris is the capital of France.|Париж — столица Франции.
+traffic|ˈtræfɪk|дорожное движение|There is a lot of traffic today.|Сегодня большое движение.
+traffic lights|ˈtræfɪk laɪts|светофор|Stop at the traffic lights.|Остановитесь у светофора.
+crossing|ˈkrɒsɪŋ|переход (пешеходный)|Wait at the crossing.|Подождите у перехода.
+bench|bentʃ|скамейка|She sits on a bench in the park.|Она сидит на скамейке в парке.
+map|mæp|карта (местности)|I have a map of the city.|У меня есть карта города.
+sign|saɪn|знак; подписывать|What does this sign mean?|Что означает этот знак?
+entrance|ˈentrəns|вход|The entrance is on the left.|Вход слева.
+exit|ˈeksɪt|выход|Where is the exit?|Где выход?
+place|pleɪs|место|This is a beautiful place.|Это красивое место.
+busy|ˈbɪzi|занятый, оживлённый|This is a busy street.|Это оживлённая улица.

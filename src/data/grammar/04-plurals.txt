@@ -1,0 +1,22 @@
+# Много предметов. This и these
+> one book, two books, these books
+Чтобы сказать о нескольких предметах, добавьте *-s*: *a car — cars*.
+| после s, x, ch, sh | -es | a box — boxes
+| согласная + y | -ies | a city — cities
+| f, fe в конце | часто -ves | a knife — knives
+Некоторые слова меняются по-своему: *man — men*, *woman — women*, *child — children*, *foot — feet*, *tooth — teeth*, *person — people*.
+Указываем на предметы так:
+| один, рядом | this | This book is new.
+| один, далеко | that | That house is old.
+| несколько, рядом | these | These books are new.
+| несколько, далеко | those | Those houses are old.
++ These children are my cousins. | Эти дети — мои двоюродные братья и сёстры.
+---
+? I have two ___. | children / childs / childrens | У меня двое детей. | *Child* меняется по-своему: *children*.
+? There are three ___ in the room. | women / womans / womens | В комнате три женщины. | *Woman — women*, без *-s*.
+? ___ shoes are new. | These / This / That | Эти туфли новые. | Туфель несколько, поэтому *these*.
+? Look at ___ bird over there! | that / those / these | Посмотри на ту птицу вон там! | Птица одна и далеко: *that*.
+= London and Paris are big ___. (city) | cities | Лондон и Париж — большие города. | Согласная + *y* превращается в *-ies*.
+= I need two ___. (box) | boxes | Мне нужны две коробки. | После *x* добавляем *-es*.
+~ These apples are very sweet. | Эти яблоки очень сладкие. | *These* + предметы + *are*.
+~ Who are those people? | Кто те люди? | *People* — это «они»: *are those people*.
