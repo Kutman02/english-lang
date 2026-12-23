@@ -12,7 +12,7 @@ npm run preview
 
 ## Vercel
 
-Репозиторий подключён к Vercel: каждая отправка в `main` публикует новую версию. Файл [vercel.json](../vercel.json) отдаёт `index.html` на все адреса без точки, поэтому прямые ссылки вроде `/grammar/be` открываются.
+Репозиторий подключён к Vercel: каждая отправка в `main` публикует новую версию на [english-lang.vercel.app](https://english-lang.vercel.app). Файл [vercel.json](../vercel.json) отдаёт `index.html` на все адреса без точки, поэтому прямые ссылки вроде `/grammar/be` открываются.
 
 ## Другой хостинг
 
